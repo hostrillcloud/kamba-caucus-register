@@ -119,6 +119,8 @@ button,input,select{font:inherit;color:inherit}
 .person{border:1px solid var(--line);border-radius:14px;padding:20px 20px 4px;margin:0 0 18px;background:linear-gradient(#fff,#fff) padding-box;position:relative}
 .person:before{content:"";position:absolute;left:-1px;top:18px;bottom:18px;width:3px;border-radius:3px;background:var(--gold)}
 .person.focus{border:2px solid var(--gold);box-shadow:0 0 0 5px rgba(201,162,39,.16),0 14px 30px -18px rgba(176,138,28,.6);animation:in .4s ease}
+.q.focusq{border:2px solid var(--gold);border-radius:14px;padding:14px 16px 12px;box-shadow:0 0 0 5px rgba(201,162,39,.16)}
+.q.focusq .need{display:inline-block;margin:0 0 8px}
 .need{margin-left:auto;font-size:11px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:#7A4E00;background:#FFE9A8;padding:4px 9px;border-radius:999px;white-space:nowrap}
 .person-head{flex-wrap:wrap;row-gap:8px}
 @media (max-width:620px){.need{order:-1;flex-basis:100%;max-width:max-content;margin-left:0}}
@@ -1406,7 +1408,7 @@ select.input{appearance:none;-webkit-appearance:none;background:#fff url("data:i
     (f.children || []).forEach(function (c, i) {
       var k = 'c' + (i + 1);
       if (childAge(k) >= 18 && !c.inSchool) mark(k, 3);
-      else if (c.inSchool === 'no' && (c.hasSpouse == null || c.kids == null)) mark(k, 3);     // Sub-Principal's own family not yet captured
+      else if (c.inSchool === 'no' && (c.hasSpouse == null || c.kids == null || c.maritalUnknown)) mark(k, 3);     // Sub-Principal's own family / marital status not yet captured
       ['fil', 'mil'].forEach(function (w) {
         var box = document.getElementById(k + w + '-75'), slot = document.getElementById(k + '-' + w + 'Slot');
         if (box && !box.hidden && slot && !slot.hidden) mark(k + w, 3);
@@ -1416,6 +1418,11 @@ select.input{appearance:none;-webkit-appearance:none;background:#fff url("data:i
       var box = document.getElementById(x[0] + '-75');
       if (!$(x[2]).hidden && box && !box.hidden) mark(x[0], x[1]);
     });
+    if (f.maritalUnknown) {                                   // registered before the marital question: ask it fresh
+      var mq = document.querySelector('[data-q="marital"]');
+      if (mq && !mq.classList.contains('focusq')) { mq.classList.add('focusq'); mq.insertAdjacentHTML('afterbegin', '<span class="need">Needs your attention</span>'); }
+      parts[2] = 1; marks++;
+    }
     var list = Object.keys(parts).map(Number).sort(byPos);
     list.marks = marks;
     return list;
@@ -1436,7 +1443,7 @@ select.input{appearance:none;-webkit-appearance:none;background:#fff url("data:i
     if (isElder(k)) syncElder(k);
   }
   function fillSub(k, c) {
-    var cm = c.marital || (c.hasSpouse === true ? 'married' : c.hasSpouse === false ? 'single' : null);
+    var cm = c.maritalUnknown ? null : c.marital || (c.hasSpouse === true ? 'married' : c.hasSpouse === false ? 'single' : null);
     setRadio(k + '-mar', cm); setRadio(k + '-alive', c.spouseAlive || (c.hasSpouse === true ? 'yes' : null)); setRadio(k + '-decl', c.declareInlaws);
     syncSub(k);
     if (c.hasSpouse) fillPerson(k + 's', c.spouse);
@@ -1453,7 +1460,7 @@ select.input{appearance:none;-webkit-appearance:none;background:#fff url("data:i
     var hint = id.parentNode.querySelector('.hint') || document.createElement('div');
     hint.className = 'hint'; hint.textContent = 'Linked to your registration. To change it, contact the IT Department.';
     id.parentNode.insertBefore(hint, id.nextSibling);
-    setRadio('marital', f.marital || (f.hasSpouse ? 'married' : 'single'));
+    setRadio('marital', f.maritalUnknown ? null : f.marital || (f.hasSpouse ? 'married' : 'single'));
     setRadio('spouseAlive', f.spouseAlive || (f.hasSpouse ? 'yes' : null)); setRadio('declareIl', f.declareInlaws);
     if (f.hasSpouse) fillPerson('s', f.spouse);
     setRadio('kids', f.children.length); renderKids(f.children.length);
