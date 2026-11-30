@@ -368,16 +368,36 @@ select.input{appearance:none;-webkit-appearance:none;background:#fff url("data:i
       <section class="step" data-step="2">
         <div class="step-head">
           <div class="kicker">Part 2 of 7</div>
-          <h2>Spouse</h2>
-          <p class="lead">Your husband or wife.</p>
+          <h2>Marital Status</h2>
+          <p class="lead">Your marital status and, if applicable, your spouse.</p>
         </div>
-        <div class="q" data-q="hasSpouse">
-          <p class="q-title" id="q-sp">Do you have a spouse?</p>
-          <div class="seg" role="radiogroup" aria-labelledby="q-sp">
-            <input type="radio" name="hasSpouse" id="sp-y" value="yes"><label for="sp-y">Yes</label>
-            <input type="radio" name="hasSpouse" id="sp-n" value="no"><label for="sp-n">No</label>
+        <div class="q" data-q="marital">
+          <p class="q-title" id="q-ms">Are you married?</p>
+          <div class="seg" role="radiogroup" aria-labelledby="q-ms">
+            <input type="radio" name="marital" id="ms-m" value="married"><label for="ms-m">Married</label>
+            <input type="radio" name="marital" id="ms-s" value="single"><label for="ms-s">Not married</label>
           </div>
-          <div class="err">Please choose Yes or No.</div>
+          <div class="err">Please choose Married or Not married.</div>
+        </div>
+        <div class="q" data-q="spouseAlive" hidden>
+          <p class="q-title" id="q-sa">Is your spouse alive?</p>
+          <div class="seg" role="radiogroup" aria-labelledby="q-sa">
+            <input type="radio" name="spouseAlive" id="sa-y" value="yes"><label for="sa-y">Yes, alive</label>
+            <input type="radio" name="spouseAlive" id="sa-n" value="no"><label for="sa-n">No, deceased</label>
+          </div>
+          <div class="err">Please tell us whether your spouse is alive.</div>
+        </div>
+        <div id="widowBox" hidden>
+          <div class="notice info" style="margin:0 0 20px"><svg viewBox="0 0 24 24" fill="none" stroke-width="2"><circle cx="12" cy="12" r="9"/><path d="M12 8h.01M11 12h1v5h1"/></svg>
+            <div>We are sorry for your loss. Your late spouse&#39;s details are not required. You may still declare your <b>late spouse&#39;s parents</b> (your parents-in-law).</div></div>
+          <div class="q" data-q="declareIl">
+            <p class="q-title" id="q-di">Would you like to declare your late spouse&#39;s parents (parents-in-law)?</p>
+            <div class="seg" role="radiogroup" aria-labelledby="q-di">
+              <input type="radio" name="declareIl" id="di-y" value="yes"><label for="di-y">Yes</label>
+              <input type="radio" name="declareIl" id="di-n" value="no"><label for="di-n">No</label>
+            </div>
+            <div class="err">Please choose Yes or No.</div>
+          </div>
         </div>
         <div id="slot-spouse" hidden></div>
       </section>
@@ -451,7 +471,7 @@ select.input{appearance:none;-webkit-appearance:none;background:#fff url("data:i
         <div class="step-head">
           <div class="kicker">Part 6 of 7</div>
           <h2>Parents-in-Law</h2>
-          <p class="lead">Your spouse's parents.</p>
+          <p class="lead" id="ilLead">Your spouse's parents.</p>
         </div>
         <div class="q" data-q="inlaws">
           <p class="q-title" id="q-i">Are both of your parents-in-law alive?</p>
@@ -527,7 +547,7 @@ select.input{appearance:none;-webkit-appearance:none;background:#fff url("data:i
   var API_URL = 'https://script.google.com/macros/s/AKfycbwTE6Pi9CxDxfbKtu54fEKVWNd9IP2LkGcRX156O2h1nhZmdEsFhAAceWI48Cp3nOJg/exec';
   // Internal step numbers stay fixed (7 = Siblings); ORDER is the order the member sees.
   var ORDER = [1, 2, 3, 7, 4, 5, 6];
-  var STEP_NAMES = { 1: 'Principal', 2: 'Spouse', 3: 'Children', 7: 'Siblings', 4: 'Parents', 5: 'Parents-in-law', 6: 'Review' };
+  var STEP_NAMES = { 1: 'Principal', 2: 'Marital status', 3: 'Children', 7: 'Siblings', 4: 'Parents', 5: 'Parents-in-law', 6: 'Review' };
   function pos(n) { return ORDER.indexOf(n); }
   function stepAfter(n) { var i = pos(n) + 1; while (i < ORDER.length - 1 && !applicable(ORDER[i])) i++; return ORDER[Math.min(i, ORDER.length - 1)]; }
   function stepBefore(n) { var i = pos(n) - 1; while (i > 0 && !applicable(ORDER[i])) i--; return ORDER[Math.max(0, i)]; }
@@ -577,7 +597,15 @@ select.input{appearance:none;-webkit-appearance:none;background:#fff url("data:i
   var ICON_ID = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="5" width="18" height="14" rx="2"/><circle cx="9" cy="12" r="2.2"/><path d="M14 10h4M14 14h3"/></svg>';
   var ICON_WARN = '<svg viewBox="0 0 24 24" fill="none" stroke-width="2"><path d="M12 3l9.5 16.5h-19z"/><path d="M12 10v4M12 17h.01"/></svg>';
   var ICON_INFO = '<svg viewBox="0 0 24 24" fill="none" stroke-width="2"><circle cx="12" cy="12" r="9"/><path d="M12 8h.01M11 12h1v5h1"/></svg>';
-  var V3 = 3, ELDER = 75;
+  var V4 = 4, ELDER = 75;
+  // Marital answers. Principal: radios marital / spouseAlive / declareIl. Sub-Principal k: k-mar / k-alive / k-decl.
+  function mStat(pre) {
+    var m = radio(pre ? pre + '-mar' : 'marital'), a = radio(pre ? pre + '-alive' : 'spouseAlive'), d = radio(pre ? pre + '-decl' : 'declareIl');
+    return { married: m === 'married', single: m === 'single', answered: m !== null, spouse: m === 'married' && a === 'yes',
+      widowed: m === 'married' && a === 'no', inlaws: m === 'married' && (a === 'yes' || (a === 'no' && d === 'yes')),
+      undecided: m === null || (m === 'married' && (a === null || (a === 'no' && d === null))), m: m, a: a, d: d };
+  }
+  function spouseOn() { return mStat('').spouse; }
   var ELDER_WORDS = { fa: ['father', 'He'], mo: ['mother', 'She'], fil: ['father-in-law', 'He'], mil: ['mother-in-law', 'She'] };
   var SUB_MSG = 'Your child will be registered as a <b>Sub-Principal member</b> under you. You will be contacted for further information. An additional premium is required, part of which will be paid by Kamba Caucus as per the organisation&#39;s terms and conditions.';
 
@@ -648,7 +676,10 @@ select.input{appearance:none;-webkit-appearance:none;background:#fff url("data:i
       '<div class="subfam-h"><span class="tag">Sub-Principal family</span><h4>' + nm + '&#39;s family</h4></div>' +
       '<div class="notice sub" style="margin-bottom:18px">' + ICON_INFO + '<div>' + SUBFAM_MSG + '</div></div>' +
       '<div class="ro"><div class="lab">Parents</div><div class="ro-val" id="' + k + '-ro"></div><div class="hint">Taken automatically from Parts 1 and 2.</div></div>' +
-      '<div class="q" data-q="' + k + '-hasSp"><p class="q-title">Does ' + nm + ' have a spouse?</p>' + seg(k + '-hasSp', [['yes', 'Yes'], ['no', 'No']]) + '<div class="err">Please choose Yes or No.</div></div>' +
+      '<div class="q" data-q="' + k + '-mar"><p class="q-title">Is ' + nm + ' married?</p>' + seg(k + '-mar', [['married', 'Married'], ['single', 'Not married']]) + '<div class="err">Please choose Married or Not married.</div></div>' +
+      '<div class="q" data-q="' + k + '-alive" hidden><p class="q-title">Is ' + nm + '&#39;s spouse alive?</p>' + seg(k + '-alive', [['yes', 'Yes, alive'], ['no', 'No, deceased']]) + '<div class="err">Please tell us whether the spouse is alive.</div></div>' +
+      '<div id="' + k + '-widow" hidden><div class="notice info" style="margin:0 0 18px">' + ICON_INFO + '<div>We are sorry for the loss. The late spouse&#39;s details are not required. You may still declare the <b>late spouse&#39;s parents</b>.</div></div>' +
+        '<div class="q" data-q="' + k + '-decl"><p class="q-title">Would you like to declare the late spouse&#39;s parents (parents-in-law)?</p>' + seg(k + '-decl', [['yes', 'Yes'], ['no', 'No']]) + '<div class="err">Please choose Yes or No.</div></div></div>' +
       '<div id="' + k + '-spSlot" hidden>' + personHTML(k + 's', SUB_SP_SPEC) + '</div>' +
       '<div class="q" data-q="' + k + '-gk"><p class="q-title">How many children does ' + nm + ' have?</p><div class="seg chips" role="radiogroup">' + chips + '</div>' +
         '<div class="hint" style="margin-top:8px">Children under 18, or 18 and above who are still in school. Up to 4 children are covered.</div><div class="err">Please choose a number (or None).</div></div>' +
@@ -746,15 +777,17 @@ select.input{appearance:none;-webkit-appearance:none;background:#fff url("data:i
     if (!document.getElementById(k + '-fam') || childMode(k) !== 'sub') return;
     var who = firstName(k, 'this Sub-Principal');
     $$('.subName[data-sub="' + k + '"]').forEach(function (s) { s.textContent = who; });
-    var pn = properName(readPerson('p').name), sn = radio('hasSpouse') === 'yes' ? properName(readPerson('s').name) : '';
+    var pn = properName(readPerson('p').name), sn = spouseOn() ? properName(readPerson('s').name) : '';
     document.getElementById(k + '-ro').textContent = (pn || 'Principal member') + (sn ? ' and ' + sn : '');
-    var sp = radio(k + '-hasSp') === 'yes';
+    var ms = mStat(k), sp = ms.spouse, ilOn = ms.inlaws;
+    document.querySelector('[data-q="' + k + '-alive"]').hidden = !ms.married;
+    document.getElementById(k + '-widow').hidden = !ms.widowed;
     document.getElementById(k + '-spSlot').hidden = !sp;
-    document.getElementById(k + '-ilBox').hidden = !sp;
+    document.getElementById(k + '-ilBox').hidden = !ilOn;
     var il = radio(k + '-il'), wi = radio(k + '-wil');
     document.querySelector('[data-q="' + k + '-wil"]').hidden = il !== 'one';
-    document.getElementById(k + '-filSlot').hidden = !(sp && (il === 'both' || (il === 'one' && wi === 'a')));
-    document.getElementById(k + '-milSlot').hidden = !(sp && (il === 'both' || (il === 'one' && wi === 'b')));
+    document.getElementById(k + '-filSlot').hidden = !(ilOn && (il === 'both' || (il === 'one' && wi === 'a')));
+    document.getElementById(k + '-milSlot').hidden = !(ilOn && (il === 'both' || (il === 'one' && wi === 'b')));
     var want = +(radio(k + '-gk') || 0), slot = document.getElementById(k + '-gkSlot');
     if (+slot.getAttribute('data-n') !== want) renderGrand(k, want);
     for (var j = 1; j <= want; j++) syncChild(k + 'g' + j);
@@ -930,8 +963,11 @@ select.input{appearance:none;-webkit-appearance:none;background:#fff url("data:i
     lbl.textContent = d === 'Birth Certificate' ? 'Birth certificate number' : d === 'ID' ? 'National ID number' : 'Document number';
   }
   function sync() {
-    var sp = radio('hasSpouse');
-    $('#slot-spouse').hidden = sp !== 'yes';
+    var ms = mStat('');
+    $('[data-q="spouseAlive"]').hidden = !ms.married;
+    $('#widowBox').hidden = !ms.widowed;
+    $('#slot-spouse').hidden = !ms.spouse;
+    $('#ilLead').textContent = ms.widowed ? "Your late spouse's parents." : "Your spouse's parents.";
     var pa = radio('parents'), wp = radio('whichParent');
     $('[data-q="whichParent"]').hidden = pa !== 'one';
     $('#slot-father').hidden = !(pa === 'both' || (pa === 'one' && wp === 'a'));
@@ -967,7 +1003,7 @@ select.input{appearance:none;-webkit-appearance:none;background:#fff url("data:i
   });
 
   // ── Steps ──
-  function applicable(n) { return n !== 5 || radio('hasSpouse') !== 'no'; }
+  function applicable(n) { if (n !== 5) return true; var ms = mStat(''); return ms.undecided || ms.inlaws; }
   function renderStepper() {
     var h = '';
     ORDER.forEach(function (i) {
@@ -1034,18 +1070,25 @@ select.input{appearance:none;-webkit-appearance:none;background:#fff url("data:i
       if (box && !box.classList.contains('invalid')) { b = setErr(k + '-dob', familyDobError(k)); if (b && !first) first = b; }
     }
     if (n === 1) per('p', SPECS.p);
-    if (n === 2) { q('hasSpouse', radio('hasSpouse')); if (radio('hasSpouse') === 'yes') per('s', SPECS.s); }
+    if (n === 2) {
+      var m2 = mStat(''); q('marital', m2.answered);
+      if (m2.married) q('spouseAlive', m2.a !== null);
+      if (m2.spouse) per('s', SPECS.s);
+      if (m2.widowed) q('declareIl', m2.d !== null);
+    }
     if (n === 3) {
       var k = radio('kids'); q('kids', k !== null);
       for (var i = 1; i <= +(k || 0); i++) {
         var ck = 'c' + i;
         per(ck, childSpec(i, +k));
         if (childMode(ck) !== 'sub') continue;
-        var hs = radio(ck + '-hasSp'); q(ck + '-hasSp', hs);
-        if (hs === 'yes') per(ck + 's', SUB_SP_SPEC);
+        var sm = mStat(ck); q(ck + '-mar', sm.answered);
+        if (sm.married) q(ck + '-alive', sm.a !== null);
+        if (sm.widowed) q(ck + '-decl', sm.d !== null);
+        if (sm.spouse) per(ck + 's', SUB_SP_SPEC);
         var gk = radio(ck + '-gk'); q(ck + '-gk', gk !== null);
         for (var j = 1; j <= +(gk || 0); j++) per(ck + 'g' + j, grandSpec(j, +gk));
-        if (hs === 'yes') {
+        if (sm.inlaws) {
           var il = radio(ck + '-il'), wi = radio(ck + '-wil'); q(ck + '-il', il);
           if (il === 'one') q(ck + '-wil', wi);
           if (il === 'both' || (il === 'one' && wi === 'a')) per(ck + 'fil', subElderSpec('fil'));
@@ -1095,7 +1138,7 @@ select.input{appearance:none;-webkit-appearance:none;background:#fff url("data:i
     if (cur === 6) return submit();
     var go = function () {
       if (TOKEN && FOCUS) {
-        if (cur === 2 && radio('hasSpouse') === 'yes' && !radio('inlaws')) { show(5); return; }   // spouse just added → ask about parents-in-law
+        if (cur === 2 && mStat('').inlaws && !radio('inlaws')) { show(5); return; }   // marital status changed → ask about parents-in-law
         if (cur === 7 && radio('hasSib') === 'yes' && radio('sibs') === null) { show(7); return; }
         if (reachedReview) { show(6); return; }                 // after Review: Continue always returns to Review
         var nx = FOCUS.filter(function (s) { return pos(s) > pos(cur); })[0]; show(nx || 6); return;
@@ -1167,9 +1210,10 @@ select.input{appearance:none;-webkit-appearance:none;background:#fff url("data:i
 
   // ── Payload + review ──
   function payload() {
-    var hasSpouse = radio('hasSpouse') === 'yes', kids = +(radio('kids') || 0), out = {
-      v: V3, sid: sid, startedAt: startedAt, website: $('#website').value,
-      principal: readPerson('p'), hasSpouse: hasSpouse, spouse: hasSpouse ? readPerson('s') : null, children: [],
+    var pms = mStat(''), hasSpouse = pms.spouse, kids = +(radio('kids') || 0), out = {
+      v: V4, sid: sid, startedAt: startedAt, website: $('#website').value,
+      principal: readPerson('p'), marital: pms.m, spouseAlive: pms.married ? pms.a : null, declareInlaws: pms.widowed ? pms.d : null,
+      hasSpouse: hasSpouse, spouse: hasSpouse ? readPerson('s') : null, children: [],
       parents: radio('parents'), whichParent: radio('whichParent'),
       father: null, mother: null, inlaws: null, whichInlaw: null, fil: null, mil: null,
       consent: $('#consent').checked
@@ -1177,14 +1221,15 @@ select.input{appearance:none;-webkit-appearance:none;background:#fff url("data:i
     for (var i = 1; i <= kids; i++) {
       var k = 'c' + i, c = readPerson(k);
       if (childMode(k) === 'sub') {
-        var hs = radio(k + '-hasSp'), gk = radio(k + '-gk');
-        c.hasSpouse = hs === 'yes' ? true : hs === 'no' ? false : null;
+        var cms = mStat(k), gk = radio(k + '-gk');
+        c.marital = cms.m; c.spouseAlive = cms.married ? cms.a : null; c.declareInlaws = cms.widowed ? cms.d : null;
+        c.hasSpouse = cms.spouse ? true : cms.answered ? false : null;
         c.spouse = c.hasSpouse ? readPerson(k + 's') : null;
         c.kids = gk === null ? null : [];
         for (var j = 1; j <= +(gk || 0); j++) c.kids.push(readPerson(k + 'g' + j));
-        c.inlaws = c.hasSpouse ? radio(k + '-il') : null; c.whichInlaw = c.hasSpouse ? radio(k + '-wil') : null;
-        c.fil = c.hasSpouse && !document.getElementById(k + '-filSlot').hidden ? readPerson(k + 'fil') : null;
-        c.mil = c.hasSpouse && !document.getElementById(k + '-milSlot').hidden ? readPerson(k + 'mil') : null;
+        c.inlaws = cms.inlaws ? radio(k + '-il') : null; c.whichInlaw = cms.inlaws ? radio(k + '-wil') : null;
+        c.fil = cms.inlaws && !document.getElementById(k + '-filSlot').hidden ? readPerson(k + 'fil') : null;
+        c.mil = cms.inlaws && !document.getElementById(k + '-milSlot').hidden ? readPerson(k + 'mil') : null;
       }
       out.children.push(c);
     }
@@ -1194,7 +1239,7 @@ select.input{appearance:none;-webkit-appearance:none;background:#fff url("data:i
     if (hb === 'yes') for (var b = 1; b <= +(radio('sibs') || 0); b++) out.siblings.push(readPerson('b' + b));
     if (!$('#slot-father').hidden) out.father = readPerson('fa');
     if (!$('#slot-mother').hidden) out.mother = readPerson('mo');
-    if (hasSpouse) {
+    if (pms.inlaws) {
       out.inlaws = radio('inlaws'); out.whichInlaw = radio('whichInlaw');
       if (!$('#slot-fil').hidden) out.fil = readPerson('fil');
       if (!$('#slot-mil').hidden) out.mil = readPerson('mil');
@@ -1239,19 +1284,21 @@ select.input{appearance:none;-webkit-appearance:none;background:#fff url("data:i
   // Update links: after the highlighted items, members can also add or change anyone (same rules and notices).
   function addMoreHTML() {
     var n = function (c, one, many) { return c === 0 ? 'None recorded' : c + ' ' + (c === 1 ? one : many) + ' recorded'; };
-    var kids = +(radio('kids') || 0), sibs = radio('hasSib') === 'yes' ? +(radio('sibs') || 0) : 0, sp = radio('hasSpouse') === 'yes';
+    var kids = +(radio('kids') || 0), sibs = radio('hasSib') === 'yes' ? +(radio('sibs') || 0) : 0, ams = mStat(''), sp = ams.spouse;
     var par = radio('parents'), il = radio('inlaws');
     var b = [['7', '+ Add siblings', n(sibs, 'sibling', 'siblings')],
       ['3', '+ Add or change children', n(kids, 'child', 'children')]];
-    if (!sp) b.push(['2', '+ Add spouse', 'None recorded']);
+    if (!sp) b.push(['2', '+ Marital status / spouse', ams.widowed ? 'Married · spouse deceased' : ams.single ? 'Not married' : 'Not recorded']);
     b.push(['4', '+ Add parents', par === 'both' ? '2 parents recorded' : par === 'one' ? '1 parent recorded' : 'None recorded']);
-    if (sp) b.push(['5', '+ Add parents-in-law', il === 'both' ? '2 parents-in-law recorded' : il === 'one' ? '1 parent-in-law recorded' : 'None recorded']);
+    if (ams.inlaws) b.push(['5', '+ Add parents-in-law', il === 'both' ? '2 parents-in-law recorded' : il === 'one' ? '1 parent-in-law recorded' : 'None recorded']);
     return '<div class="addmore" id="addMore"><h4>Would you like to add anyone else?</h4>' +
       '<p>You can also add or change family members, for example siblings or a Sub-Principal&#39;s family. The same rules and notices apply. If nothing else is needed, simply submit below.</p>' +
       '<div class="addgrid">' + b.map(function (x) { return '<button type="button" class="addbtn" data-edit="' + x[0] + '"><b>' + x[1] + '</b><span>' + x[2] + '</span></button>'; }).join('') + '</div></div>';
   }
   function buildReview() {
-    var h = TOKEN ? addMoreHTML() : '';
+    var h = TOKEN ? addMoreHTML() : '', rms = mStat('');
+    var mline = rms.spouse ? '' : rms.widowed ? 'Married · spouse deceased' + (rms.d === 'yes' ? " · late spouse's parents declared" : '') : rms.single ? 'Not married' : '';
+    if (mline) h += '<div class="rv"><div class="rv-h"><div><span class="rel">Marital status</span><br><b>' + esc(mline) + '</b></div><button type="button" class="link" data-edit="2">Edit</button></div></div>';
     people().forEach(function (o) {
       var x = o.x;
       h += '<div class="rv"><div class="rv-h"><div><span class="rel">' + esc(o.rel) + '</span><br><b>' + esc(properName(x.name)) + '</b></div><button type="button" class="link" data-edit="' + o.step + '">Edit</button></div><dl>' +
@@ -1389,12 +1436,14 @@ select.input{appearance:none;-webkit-appearance:none;background:#fff url("data:i
     if (isElder(k)) syncElder(k);
   }
   function fillSub(k, c) {
-    if (c.hasSpouse === true || c.hasSpouse === false) setRadio(k + '-hasSp', c.hasSpouse ? 'yes' : 'no');
+    var cm = c.marital || (c.hasSpouse === true ? 'married' : c.hasSpouse === false ? 'single' : null);
+    setRadio(k + '-mar', cm); setRadio(k + '-alive', c.spouseAlive || (c.hasSpouse === true ? 'yes' : null)); setRadio(k + '-decl', c.declareInlaws);
+    syncSub(k);
     if (c.hasSpouse) fillPerson(k + 's', c.spouse);
     if (Array.isArray(c.kids)) setRadio(k + '-gk', c.kids.length);
     syncSub(k);
     (c.kids || []).forEach(function (g, j) { fillPerson(k + 'g' + (j + 1), g); });
-    if (c.hasSpouse) { setRadio(k + '-il', c.inlaws); setRadio(k + '-wil', c.whichInlaw); syncSub(k); fillPerson(k + 'fil', c.fil); fillPerson(k + 'mil', c.mil); }
+    if (c.hasSpouse || c.spouseAlive === 'no') { setRadio(k + '-il', c.inlaws); setRadio(k + '-wil', c.whichInlaw); syncSub(k); fillPerson(k + 'fil', c.fil); fillPerson(k + 'mil', c.mil); }
     syncSub(k);
   }
   function fill(f) {
@@ -1404,7 +1453,8 @@ select.input{appearance:none;-webkit-appearance:none;background:#fff url("data:i
     var hint = id.parentNode.querySelector('.hint') || document.createElement('div');
     hint.className = 'hint'; hint.textContent = 'Linked to your registration. To change it, contact the IT Department.';
     id.parentNode.insertBefore(hint, id.nextSibling);
-    setRadio('hasSpouse', f.hasSpouse ? 'yes' : 'no');
+    setRadio('marital', f.marital || (f.hasSpouse ? 'married' : 'single'));
+    setRadio('spouseAlive', f.spouseAlive || (f.hasSpouse ? 'yes' : null)); setRadio('declareIl', f.declareInlaws);
     if (f.hasSpouse) fillPerson('s', f.spouse);
     setRadio('kids', f.children.length); renderKids(f.children.length);
     f.children.forEach(function (c, i) { fillPerson('c' + (i + 1), c); if (c.inSchool === 'no') fillSub('c' + (i + 1), c); });
@@ -1413,7 +1463,7 @@ select.input{appearance:none;-webkit-appearance:none;background:#fff url("data:i
     if (f.hasSiblings && sibs.length) { setRadio('sibs', sibs.length); renderSibs(sibs.length); sibs.forEach(function (s, i) { fillPerson('b' + (i + 1), s); }); }
     setRadio('parents', f.parents); setRadio('whichParent', f.whichParent);
     fillPerson('fa', f.father); fillPerson('mo', f.mother);
-    if (f.hasSpouse) { setRadio('inlaws', f.inlaws); setRadio('whichInlaw', f.whichInlaw); fillPerson('fil', f.fil); fillPerson('mil', f.mil); }
+    if (f.hasSpouse || f.spouseAlive === 'no') { setRadio('inlaws', f.inlaws); setRadio('whichInlaw', f.whichInlaw); fillPerson('fil', f.fil); fillPerson('mil', f.mil); }
     sync();
   }
   function startUpdateMode() {
@@ -1488,7 +1538,8 @@ select.input{appearance:none;-webkit-appearance:none;background:#fff url("data:i
   document.addEventListener('change', queueSave);
   function applyDraft(d) {
     var f = d.f || {};
-    ['hasSpouse', 'parents', 'whichParent', 'inlaws', 'whichInlaw', 'hasSib'].forEach(function (n) { if (f['r:' + n]) setRadio(n, f['r:' + n]); });
+    if (f['r:hasSpouse'] === 'yes' && !f['r:marital']) { f['r:marital'] = 'married'; f['r:spouseAlive'] = 'yes'; }   // progress saved by the previous form version
+    ['marital', 'spouseAlive', 'declareIl', 'parents', 'whichParent', 'inlaws', 'whichInlaw', 'hasSib'].forEach(function (n) { if (f['r:' + n]) setRadio(n, f['r:' + n]); });
     if (f['r:kids'] != null) { setRadio('kids', f['r:kids']); renderKids(+f['r:kids']); }
     if (f['r:sibs'] != null) { setRadio('sibs', f['r:sibs']); renderSibs(+f['r:sibs']); }
     var setAll = function () {
