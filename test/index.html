@@ -1,0 +1,1653 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex, nofollow"><title>[TEST] Kamba Caucus · Group Last Expense Cover Data Capture</title>
+<meta name="description" content="Register yourself and your family for the Kamba Caucus Group Last Expense Cover. Takes about 2 minutes.">
+<meta name="theme-color" content="#14213D">
+<meta name="referrer" content="no-referrer">
+<meta name="robots" content="noindex, nofollow">
+<link rel="icon" type="image/svg+xml" href="favicon.svg">
+<link rel="apple-touch-icon" href="icon-180.png">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://hostrillcloud.github.io/kamba-caucus-register/">
+<meta property="og:title" content="Kamba Caucus · Group Last Expense Cover Data Capture">
+<meta property="og:description" content="Register yourself and your family in a few minutes. Confidential & secure.">
+<meta property="og:image" content="https://hostrillcloud.github.io/kamba-caucus-register/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+
+<meta name="color-scheme" content="light">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --navy:#14213D; --navy-2:#1B2A4A; --navy-3:#24365E;
+  --gold:#C9A227; --gold-2:#B08A1C; --gold-soft:#F6EED6;
+  --ink:#111827; --ink-2:#374151; --muted:#6B7280; --line:#E3E6EC; --line-2:#CBD2DE;
+  --bg:#F5F3EE; --card:#FFFFFF; --err:#B42318; --err-bg:#FEF3F2; --ok:#067647;
+  --r:16px; --r-sm:10px;
+  --shadow:0 1px 2px rgba(16,24,40,.04),0 12px 32px -8px rgba(20,33,61,.12);
+}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%;scroll-padding-bottom:120px}
+.field,.q{scroll-margin-bottom:120px}
+body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.55 Inter,system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;-webkit-font-smoothing:antialiased}
+button,input,select{font:inherit;color:inherit}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+.hp{position:absolute;left:-10000px;width:1px;height:1px;opacity:0}
+
+/* Hero */
+.hero{position:relative;overflow:hidden;color:#fff;padding:44px 22px 104px;
+  background:radial-gradient(1200px 400px at 85% -10%,rgba(201,162,39,.16),transparent 60%),linear-gradient(120deg,#0F1A33 0%,var(--navy-2) 55%,var(--navy-3) 100%)}
+.hero:after{content:"";position:absolute;inset:0;pointer-events:none;opacity:.35;
+  background:repeating-linear-gradient(115deg,transparent 0 22px,rgba(255,255,255,.045) 22px 23px);
+  -webkit-mask-image:linear-gradient(90deg,transparent 45%,#000);mask-image:linear-gradient(90deg,transparent 45%,#000)}
+.hero-in{position:relative;z-index:1;max-width:780px;margin:0 auto}
+.rule{width:56px;height:3px;background:var(--gold);border-radius:2px;margin-bottom:16px}
+.eyebrow{font-size:12px;letter-spacing:.22em;font-weight:700;color:var(--gold);text-transform:uppercase}
+.hero h1{font-family:"Playfair Display",Georgia,serif;font-weight:700;font-size:clamp(28px,5.2vw,44px);line-height:1.12;margin:8px 0 10px;letter-spacing:-.01em}
+.hero p{margin:0;color:#D3DAE8;font-size:15.5px;max-width:560px}
+.hero .meta{display:flex;gap:18px;flex-wrap:wrap;margin-top:18px;font-size:13px;color:#B9C3D6}
+.hero .meta span{display:inline-flex;align-items:center;gap:7px}
+.hero .meta svg{width:15px;height:15px;stroke:var(--gold)}
+
+/* Shell */
+.shell{max-width:780px;margin:-72px auto 0;padding:0 16px 120px;position:relative;z-index:2}
+.panel{background:var(--card);border-radius:var(--r);box-shadow:var(--shadow);border:1px solid rgba(20,33,61,.06)}
+
+/* Stepper */
+.stepper{padding:14px 22px 18px;margin-bottom:16px}
+.stepper-top{display:flex;align-items:center;justify-content:flex-end;gap:12px;margin-bottom:10px;min-height:30px}
+.saved-note{display:inline-flex;align-items:center;gap:6px;margin-right:auto;font-size:12.5px;color:#2E7D4F;font-weight:600}
+.saved-note svg{width:15px;height:15px;stroke:#2E7D4F}
+.exit{appearance:none;display:inline-flex;align-items:center;gap:6px;background:none;border:1.5px solid var(--line-2);border-radius:999px;padding:5px 12px 5px 9px;font:inherit;font-size:13px;font-weight:600;color:var(--ink-2);cursor:pointer}
+.exit:hover{border-color:var(--navy-3);color:var(--navy)}
+.exit svg{width:14px;height:14px;stroke:currentColor}
+.resume{display:flex;gap:12px;align-items:flex-start;background:#EAF7EE;border:1.5px solid #9BD3AE;border-radius:14px;padding:16px 18px;margin:0 0 22px;color:#1F5133}
+.resume svg{flex:none;width:22px;height:22px;stroke:#2E7D4F;margin-top:2px}
+.resume-title{font-weight:700;font-size:15.5px;color:#14532D}
+.resume p{margin:4px 0 12px;font-size:13.5px}
+.resume-actions{display:flex;flex-wrap:wrap;gap:10px}
+.resume-actions .btn{height:44px;padding:0 18px;font-size:14.5px;margin-left:0}
+.steps{display:flex;list-style:none;margin:0;padding:0;gap:6px}
+.steps li{flex:1;min-width:0}
+.steps .bar{height:4px;border-radius:4px;background:var(--line);transition:background .35s}
+.steps li.past .bar{background:var(--navy-2)}
+.steps li.past .lbl{color:var(--navy-2)}
+.steps li.current .bar{background:linear-gradient(90deg,var(--gold),var(--gold-2))}
+.steps li.skipped .bar{background:repeating-linear-gradient(90deg,var(--line) 0 4px,transparent 4px 7px)}
+.steps .lbl{display:block;margin-top:8px;font-size:11.5px;font-weight:600;color:var(--muted);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.steps li.current .lbl{color:var(--ink)}
+.step-now{display:none;font-size:13px;color:var(--muted);margin-top:10px}
+.step-now b{color:var(--ink)}
+@media (max-width:620px){.steps .lbl{display:none}.step-now{display:block}}
+
+/* Step card */
+.step{display:none;padding:30px 28px 10px}
+.step.active{display:block;animation:in .38s cubic-bezier(.2,.7,.2,1)}
+@keyframes in{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
+.step-head{margin-bottom:22px}
+.kicker{font-size:12px;font-weight:700;letter-spacing:.16em;text-transform:uppercase;color:var(--gold-2)}
+.step h2{font-family:"Playfair Display",Georgia,serif;font-size:27px;line-height:1.2;margin:6px 0 6px;color:var(--navy)}
+.step .lead{margin:0;color:var(--muted)}
+
+/* Questions */
+.q{margin:6px 0 22px}
+.q-title{font-weight:600;color:var(--ink);margin:0 0 10px;font-size:15.5px}
+.seg{display:flex;flex-wrap:wrap;gap:8px}
+.seg input{position:absolute;opacity:0;pointer-events:none}
+.seg label{cursor:pointer;user-select:none;padding:11px 18px;border:1.5px solid var(--line-2);border-radius:999px;background:#fff;font-weight:500;color:var(--ink-2);transition:all .18s;min-height:46px;display:inline-flex;align-items:center}
+.seg label:hover{border-color:var(--navy-3)}
+.seg input:checked+label{background:var(--navy-2);border-color:var(--navy-2);color:#fff;box-shadow:0 6px 16px -8px rgba(27,42,74,.7)}
+.seg input:focus-visible+label{outline:3px solid rgba(201,162,39,.55);outline-offset:2px}
+.chips label{min-width:52px;justify-content:center;padding:11px 14px}
+/* Choice groups: 2 or 3 options always share one row, with equal-width buttons */
+.seg.cols2{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));max-width:440px}
+.seg.cols3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));max-width:540px}
+.seg.cols2 label,.seg.cols3 label{justify-content:center;text-align:center;padding-left:8px;padding-right:8px;line-height:1.25}
+@media (max-width:420px){
+  .seg.cols2 label,.seg.cols3 label{font-size:13.5px;padding:9px 6px;border-radius:12px;min-height:48px}
+  .chips{display:grid;grid-template-columns:repeat(5,minmax(0,1fr))}
+  .chips label{min-width:0;padding:11px 0}
+}
+
+/* Person card */
+.person{border:1px solid var(--line);border-radius:14px;padding:20px 20px 4px;margin:0 0 18px;background:linear-gradient(#fff,#fff) padding-box;position:relative}
+.person:before{content:"";position:absolute;left:-1px;top:18px;bottom:18px;width:3px;border-radius:3px;background:var(--gold)}
+.person.focus{border:2px solid var(--gold);box-shadow:0 0 0 5px rgba(201,162,39,.16),0 14px 30px -18px rgba(176,138,28,.6);animation:in .4s ease}
+.need{margin-left:auto;font-size:11px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:#7A4E00;background:#FFE9A8;padding:4px 9px;border-radius:999px;white-space:nowrap}
+.person-head{flex-wrap:wrap;row-gap:8px}
+@media (max-width:620px){.need{order:-1;flex-basis:100%;max-width:max-content;margin-left:0}}
+.person-head{display:flex;align-items:center;gap:10px;margin-bottom:16px}
+.person-head h3{margin:0;font-size:16.5px;color:var(--navy)}
+.tag{font-size:11px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--gold-2);background:var(--gold-soft);padding:4px 9px;border-radius:999px}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:0 16px}
+.full{grid-column:1/-1}
+@media (max-width:620px){.grid{grid-template-columns:1fr}.step{padding:24px 18px 6px}.person{padding:18px 16px 2px}}
+
+.field{margin-bottom:16px}
+.field>label,.field>.lab{display:block;font-size:13px;font-weight:600;color:var(--ink-2);margin-bottom:7px}
+.opt{font-weight:500;color:var(--muted)}
+.input{width:100%;height:50px;padding:0 14px;border:1.5px solid var(--line-2);border-radius:var(--r-sm);background:#fff;transition:border-color .15s,box-shadow .15s;font-size:16px}
+.input:hover{border-color:#AEB8C8}
+.input:focus{outline:none;border-color:var(--navy-3);box-shadow:0 0 0 4px rgba(36,54,94,.12)}
+input[type=date].input{appearance:none;-webkit-appearance:none;min-height:50px}
+.field .seg label{padding:10px 16px;min-height:46px;font-size:14.5px}
+.fixed{display:inline-flex;align-items:center;gap:9px;min-height:46px;padding:10px 16px;border-radius:999px;background:#EEF1F7;border:1.5px solid #D5DBE7;color:var(--navy-2);font-weight:600;font-size:14.5px}
+.fixed svg{width:18px;height:18px;stroke:var(--gold-2)}
+.hint{font-size:12.5px;color:var(--muted);margin-top:6px}
+.err{display:none;font-size:12.5px;color:var(--err);margin-top:6px;font-weight:500}
+.invalid .input{border-color:var(--err);box-shadow:0 0 0 4px rgba(180,35,24,.08)}
+.invalid .seg label{border-color:#F3B5AE}
+.invalid .err{display:block}
+
+.note{display:flex;gap:12px;align-items:flex-start;background:#F7F8FB;border:1px solid var(--line);border-radius:12px;padding:14px 16px;color:var(--ink-2);font-size:14px;margin-bottom:18px}
+.note svg{flex:none;width:20px;height:20px;stroke:var(--navy-3);margin-top:1px}
+
+/* Actions */
+.actions{position:sticky;bottom:0;z-index:5;display:flex;justify-content:space-between;gap:12px;padding:16px 28px 22px;background:linear-gradient(rgba(255,255,255,0),#fff 28%);border-radius:0 0 var(--r) var(--r);pointer-events:none}
+.actions .btn{pointer-events:auto}
+.btn{appearance:none;border:0;cursor:pointer;height:52px;padding:0 26px;border-radius:12px;font-weight:600;font-size:15.5px;display:inline-flex;align-items:center;gap:10px;transition:transform .08s,box-shadow .2s,background .2s}
+.btn:active{transform:translateY(1px)}
+.btn:focus-visible{outline:3px solid rgba(201,162,39,.6);outline-offset:2px}
+.btn-primary{background:var(--navy-2);color:#fff;box-shadow:0 10px 22px -12px rgba(20,33,61,.9);margin-left:auto}
+.btn-primary:hover{background:var(--navy)}
+.btn-gold{background:linear-gradient(180deg,#D4AF37,var(--gold-2));color:#1A1405;box-shadow:0 10px 22px -12px rgba(176,138,28,.9)}
+.btn-ghost{background:transparent;color:var(--ink-2);border:1.5px solid var(--line-2)}
+.btn-ghost:hover{border-color:var(--navy-3);color:var(--navy)}
+.btn[disabled]{opacity:.6;cursor:not-allowed}
+.btn svg{width:18px;height:18px}
+@media (max-width:620px){.actions{padding:14px 18px 18px}.btn{height:50px;padding:0 20px}}
+
+/* Review */
+.rv{border:1px solid var(--line);border-radius:14px;margin-bottom:12px;overflow:hidden}
+.addmore{border:1px solid #E7D9A6;background:linear-gradient(180deg,#FFFCF2,#FFF);border-radius:14px;padding:18px 18px 16px;margin:0 0 18px;position:relative}
+.addmore:before{content:"";position:absolute;left:-1px;top:16px;bottom:16px;width:3px;border-radius:3px;background:var(--gold)}
+.addmore h4{margin:0 0 4px;font-size:16px;color:var(--navy)}
+.addmore p{margin:0 0 14px;font-size:13.5px;color:var(--muted);line-height:1.5}
+.addgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(210px,1fr));gap:10px}
+.addbtn{display:flex;flex-direction:column;align-items:flex-start;gap:2px;text-align:left;border:1px solid var(--line-2);background:#fff;border-radius:12px;padding:11px 14px;cursor:pointer;font:inherit;color:var(--ink);transition:border-color .2s,box-shadow .2s}
+.addbtn:hover,.addbtn:focus-visible{border-color:var(--navy-2);box-shadow:0 6px 16px -10px rgba(27,42,74,.45);outline:none}
+.addbtn b{font-size:14.5px;color:var(--navy)}
+.addbtn span{font-size:12.5px;color:var(--muted)}
+@media (max-width:620px){.addgrid{grid-template-columns:1fr 1fr}.addbtn{padding:10px 12px}.addbtn b{font-size:13.5px}}
+.rv-h{display:flex;align-items:center;justify-content:space-between;gap:10px;padding:12px 16px;background:#F8F9FB;border-bottom:1px solid var(--line)}
+.rv-h b{color:var(--navy);font-size:15px}
+.rv-h .rel{font-size:12px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:var(--gold-2)}
+.rv dl{display:grid;grid-template-columns:170px 1fr;margin:0;padding:10px 16px}
+.rv dt{color:var(--muted);font-size:13.5px;padding:5px 0}
+.rv dd{margin:0;padding:5px 0;font-weight:500;font-size:14.5px;word-break:break-word}
+@media (max-width:620px){.rv dl{grid-template-columns:1fr}.rv dt{padding-bottom:0}.rv dd{padding-top:0;margin-bottom:6px}}
+.link{background:none;border:0;padding:0;color:var(--navy-3);font-weight:600;font-size:13px;cursor:pointer;text-decoration:underline;text-underline-offset:3px}
+.consent{display:flex;gap:12px;align-items:flex-start;padding:16px;border:1.5px solid var(--line-2);border-radius:12px;cursor:pointer;margin:18px 0 10px;background:#FFFDF6}
+.consent input{width:22px;height:22px;flex:none;margin-top:1px;accent-color:var(--navy-2)}
+.dupguard{display:flex;gap:12px;align-items:flex-start;background:#FEF3F2;border:1.5px solid #F04438;border-radius:14px;padding:16px 18px;margin:4px 0 18px;color:#7A271A;box-shadow:0 8px 24px -14px rgba(180,35,24,.45);animation:in .35s ease}
+.dupguard svg{flex:none;width:22px;height:22px;stroke:#D92D20;margin-top:1px}
+.dupguard .dup-title{font-weight:700;color:#B42318;font-size:15.5px;margin-bottom:4px}
+.dupguard p{margin:0 0 12px;font-size:14px;line-height:1.55}
+.dup-links{display:flex;flex-wrap:wrap;gap:8px}
+.landing{padding:30px 28px 26px}
+.landing h2{font-family:"Playfair Display",Georgia,serif;font-size:27px;line-height:1.2;margin:6px 0 6px;color:var(--navy)}
+.landing .lead{margin:0 0 20px;color:var(--muted)}
+.choices{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;align-items:stretch}
+.choice{appearance:none;width:100%;height:100%;position:relative;display:flex;flex-direction:column;align-items:flex-start;gap:14px;text-align:left;cursor:pointer;background:#fff;border:1.5px solid var(--line-2);border-radius:16px;padding:20px 20px 22px;font:inherit;color:inherit;transition:border-color .18s,box-shadow .18s,transform .08s}
+.choice:hover{border-color:var(--navy-3);box-shadow:0 12px 26px -16px rgba(20,33,61,.55)}
+.choice:active{transform:translateY(1px)}
+.choice:focus-visible{outline:3px solid rgba(201,162,39,.55);outline-offset:2px}
+.choice .ico{flex:none;width:48px;height:48px;border-radius:14px;display:grid;place-items:center;background:var(--navy-2)}
+.choice .ico svg{width:24px;height:24px;stroke:var(--gold)}
+.choice#goRequest .ico{background:var(--gold-soft)}
+.choice#goRequest .ico svg{stroke:var(--navy-2)}
+.choice .ct{flex:1;min-width:0}
+.choice .ct b{display:block;font-size:16.5px;color:var(--navy)}
+.choice .ct small{display:block;margin-top:3px;color:var(--muted);font-size:13.5px;line-height:1.45}
+.choice .go{position:absolute;top:18px;right:18px;font-size:28px;line-height:1;color:var(--gold-2)}
+.choice .ct{width:100%}
+.req-actions{display:flex;justify-content:space-between;gap:12px;margin-top:6px}
+@media (max-width:620px){.landing{padding:24px 18px 20px}.choices{gap:10px}.choice{padding:16px 14px 18px;gap:12px}.choice .ico{width:42px;height:42px}.choice .go{top:14px;right:12px;font-size:24px}}
+@media (max-width:400px){.choice{padding:14px 12px 16px;border-radius:14px}.choice .ct b{font-size:15px}.choice .ct small{font-size:12.5px}.choice .ico{width:38px;height:38px;border-radius:12px}.choice .ico svg{width:20px;height:20px}}
+.dup-links .dup-req{background:#B42318;color:#fff;border-color:#B42318}
+.dup-links a{display:inline-flex;align-items:center;min-height:40px;padding:8px 14px;border-radius:999px;background:#fff;border:1.5px solid #FDA29B;color:#B42318;font-weight:600;font-size:14px;text-decoration:none}
+.alert{display:none;background:var(--err-bg);border:1px solid #FECDCA;color:var(--err);border-radius:12px;padding:14px 16px;margin:0 0 18px;font-size:14px}
+.alert.show{display:block}
+.alert ul{margin:6px 0 0;padding-left:18px}
+
+/* Overlay + success */
+.overlay{position:fixed;inset:0;background:rgba(15,26,51,.55);backdrop-filter:blur(3px);display:none;align-items:center;justify-content:center;z-index:50}
+.overlay.show{display:flex}
+.overlay .box{background:#fff;border-radius:16px;padding:28px 30px;display:flex;gap:16px;align-items:center;box-shadow:var(--shadow);font-weight:600;color:var(--navy)}
+.spin{width:26px;height:26px;border-radius:50%;border:3px solid var(--line);border-top-color:var(--gold);animation:sp 1s linear infinite}
+@keyframes sp{to{transform:rotate(360deg)}}
+.done{display:none;text-align:center;padding:48px 28px}
+.done.show{display:block;animation:in .5s ease}
+.seal{width:84px;height:84px;margin:0 auto 18px;border-radius:50%;display:grid;place-items:center;background:radial-gradient(circle at 30% 30%,#E5C766,var(--gold-2));box-shadow:0 14px 30px -14px rgba(176,138,28,.9)}
+.seal svg{width:40px;height:40px;stroke:#fff}
+.done h2{font-family:"Playfair Display",Georgia,serif;color:var(--navy);font-size:30px;margin:0 0 8px}
+.done p{color:var(--muted);margin:0 auto;max-width:460px}
+.ref{display:inline-block;margin:22px 0 6px;padding:12px 20px;border-radius:12px;background:var(--gold-soft);color:var(--navy);font-weight:700;letter-spacing:.04em}
+footer{max-width:780px;margin:0 auto;text-align:center;color:var(--muted);font-size:12.5px;padding:8px 16px 32px}
+.support{background:var(--card);border:1px solid rgba(20,33,61,.08);border-radius:var(--r);box-shadow:var(--shadow);padding:22px 20px;margin-bottom:22px}
+.support-title{font-family:"Playfair Display",Georgia,serif;font-size:19px;font-weight:700;color:var(--navy)}
+.support p{margin:4px 0 14px;font-size:14px;color:var(--ink-2)}
+.support-links{display:flex;flex-wrap:wrap;justify-content:center;gap:10px}
+.support-links a{display:inline-flex;align-items:center;gap:8px;min-height:44px;padding:10px 16px;border-radius:999px;border:1.5px solid var(--line-2);color:var(--navy-2);font-weight:600;font-size:14.5px;text-decoration:none;transition:border-color .15s,background .15s}
+.support-links a:hover{border-color:var(--gold);background:#FFFDF6}
+.support-links svg{width:17px;height:17px;stroke:var(--gold-2)}
+.motto{font-family:"Playfair Display",Georgia,serif;font-style:italic;font-size:17px;color:var(--navy-2);letter-spacing:.02em;margin:0 0 12px}
+.motto:before,.motto:after{content:"";display:inline-block;width:28px;height:1.5px;background:var(--gold);vertical-align:middle;margin:0 12px}
+.legal svg{width:13px;height:13px;vertical-align:-2px;stroke:var(--muted)}
+.notice{display:flex;gap:12px;align-items:flex-start;border-radius:12px;padding:14px 16px;font-size:14px;line-height:1.5;margin:2px 0 4px}
+.notice svg{flex:none;width:20px;height:20px;margin-top:1px}
+.notice p{margin:0 0 8px}
+.notice.warn{background:#FFF8E6;border:1px solid #F1D48A;color:#5C4210}
+.notice.warn svg{stroke:#B08A1C}
+.notice.info{background:#EEF4FF;border:1px solid #C9D8F5;color:#1E3A6E}
+.notice.info svg{stroke:#2B4C8C}
+.notice.sub{background:#EAF7EE;border:1px solid #BFE3CB;color:#1F5133}
+.notice.sub svg{stroke:#2E7D4F}
+.check{display:flex;gap:10px;align-items:flex-start;cursor:pointer;font-weight:600;color:var(--ink)}
+.check input{width:20px;height:20px;flex:none;margin:1px 0 0;accent-color:var(--navy-2)}
+.adult{border-top:1px dashed var(--line-2);margin-top:4px;padding-top:16px}
+.subfam{margin:4px 0 18px;padding:18px 16px 4px;border:1px solid #BFE3CB;border-radius:14px;background:#FAFDFB}
+.subfam-h{display:flex;align-items:center;flex-wrap:wrap;gap:10px;margin-bottom:14px}
+.subfam-h h4{margin:0;font-size:15.5px;color:var(--navy)}
+.subfam .tag{color:#1F5133;background:#DDF2E3}
+.subfam .person{background:#fff}
+.ro{margin:0 0 20px}
+.ro-val{font-weight:600;color:var(--ink);padding:11px 13px;border:1px dashed var(--line-2);border-radius:10px;background:#fff;margin-top:6px}
+.tag.extra{color:#1F5133;background:#DDF2E3}
+@media (max-width:620px){.subfam{padding:16px 12px 2px}}
+select.input{appearance:none;-webkit-appearance:none;background:#fff url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%236B7280' stroke-width='2'%3E%3Cpath d='M6 9l6 6 6-6'/%3E%3C/svg%3E") no-repeat right 12px center/18px;padding-right:40px}
+.input[readonly]{background:#F3F5F9;color:var(--ink-2)}
+.ubanner{display:flex;gap:12px;align-items:flex-start;margin:22px 28px 0;padding:14px 16px;border-radius:12px;background:var(--gold-soft);border:1px solid #E8D59B;color:var(--navy);font-size:14px}
+.ubanner svg{flex:none;width:20px;height:20px;stroke:var(--gold-2);margin-top:1px}
+@media (max-width:620px){.ubanner{margin:18px 18px 0}}
+.rv .flag{grid-column:1/-1;margin:4px 0 2px;padding:8px 12px;border-radius:10px;background:#EAF7EE;color:#1F5133;font-size:13px;font-weight:600}
+[hidden]{display:none!important}
+</style>
+</head>
+<body><div style="position:sticky;top:0;z-index:9999;background:#C9A227;color:#1B2A4A;text-align:center;font:700 13px/1.35 Inter,Arial,sans-serif;letter-spacing:.06em;padding:8px 12px">TEST ENVIRONMENT · NOT FOR REAL REGISTRATIONS · data goes to the test sheet only</div>
+<header class="hero">
+  <div class="hero-in">
+    <div class="rule"></div>
+    <div class="eyebrow">Kamba Caucus</div>
+    <h1>Group Last Expense Cover Data Capture</h1>
+    <p>Member &amp; family registration. Register yourself and your family in a few minutes.</p>
+    <div class="meta">
+      <span><svg viewBox="0 0 24 24" fill="none" stroke-width="2"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>About 2 minutes</span>
+      <span><svg viewBox="0 0 24 24" fill="none" stroke-width="2"><rect x="4" y="10" width="16" height="10" rx="2"/><path d="M8 10V7a4 4 0 0 1 8 0v3"/></svg>Confidential &amp; secure</span>
+    </div>
+  </div>
+</header>
+
+<main class="shell">
+  <div class="panel stepper" id="stepper">
+    <div class="stepper-top"><span class="saved-note" id="savedNote" hidden><svg viewBox="0 0 24 24" fill="none" stroke-width="2.4"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>Progress saved on this device</span>
+      <button type="button" class="exit" id="exitBtn" aria-label="Exit to the start page"><svg viewBox="0 0 24 24" fill="none" stroke-width="2.2"><path d="M6 6l12 12M18 6L6 18"/></svg>Exit</button></div>
+    <ol class="steps" id="steps"></ol>
+    <div class="step-now" id="stepNow"></div>
+  </div>
+
+  <div class="panel" id="app">
+    <div class="ubanner" id="ubanner" hidden><svg viewBox="0 0 24 24" fill="none" stroke-width="2"><path d="M12 20h9M16.5 3.5a2.1 2.1 0 0 1 3 3L7 19l-4 1 1-4z"/></svg><div id="ubannerText"></div></div>
+    <div class="done show" id="linkErr" hidden>
+      <div class="seal" style="background:radial-gradient(circle at 30% 30%,#9AA7BF,#4B5A78)"><svg viewBox="0 0 24 24" fill="none" stroke-width="3"><path d="M12 7v6M12 17h.01"/></svg></div>
+      <h2>Link not available</h2>
+      <p id="linkErrText"></p>
+    </div>
+    <!-- Landing: choose what to do -->
+    <section class="landing" id="landing" hidden>
+      <div class="resume" id="resumeCard" hidden>
+        <svg viewBox="0 0 24 24" fill="none" stroke-width="2"><path d="M12 8v4l3 2"/><circle cx="12" cy="12" r="9"/></svg>
+        <div>
+          <div class="resume-title">Welcome back. Your unfinished registration is saved.</div>
+          <p id="resumeText"></p>
+          <div class="resume-actions">
+            <button type="button" class="btn btn-primary" id="resumeGo">Continue where I left off</button>
+            <button type="button" class="btn btn-ghost" id="resumeNew">Start again</button>
+          </div>
+        </div>
+      </div>
+      <div class="kicker">Welcome</div>
+      <h2>What would you like to do?</h2>
+      <p class="lead">Choose an option below.</p>
+      <div class="choices">
+        <button type="button" class="choice" id="goRegister">
+          <span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke-width="2"><path d="M12 20h9"/><path d="M16.5 3.5a2.1 2.1 0 0 1 3 3L7 19l-4 1 1-4z"/></svg></span>
+          <span class="ct"><b>Register my family</b><small>New registration for you and your family. About 2 minutes.</small></span>
+          <span class="go">›</span>
+        </button>
+        <button type="button" class="choice" id="goRequest">
+          <span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke-width="2"><path d="M21 12a9 9 0 1 1-2.64-6.36"/><path d="M21 4v5h-5"/></svg></span>
+          <span class="ct"><b>Request a data update</b><small>Already registered? Get a secure link to update your family's details.</small></span>
+          <span class="go">›</span>
+        </button>
+      </div>
+    </section>
+
+    <!-- Request a data update -->
+    <section class="landing" id="reqView" hidden>
+      <div class="kicker">Already registered</div>
+      <h2>Request a data update</h2>
+      <p class="lead">Enter the National ID number and phone number you registered with. A secure link will be emailed to your <b>registered email address</b>.</p>
+      <div class="alert" id="reqErr" role="alert"></div>
+      <div class="grid" style="margin-top:6px">
+        <div class="field full" data-f="rq-id"><label for="rq-id">National ID number <span class="opt">(principal member)</span></label>
+          <input class="input" id="rq-id" type="text" maxlength="25" autocomplete="off" autocapitalize="characters" spellcheck="false"><div class="err"></div></div>
+        <div class="field full" data-f="rq-phone"><label for="rq-phone">Registered telephone number</label>
+          <input class="input" id="rq-phone" type="tel" inputmode="tel" maxlength="20" autocomplete="tel" placeholder="0712 345 678"><div class="err"></div></div>
+      </div>
+      <div class="req-actions">
+        <button type="button" class="btn btn-ghost" id="reqBack"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M15 18l-6-6 6-6"/></svg>Back</button>
+        <button type="button" class="btn btn-primary" id="reqSend">Send secure link<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button>
+      </div>
+    </section>
+    <div class="done" id="reqDone" aria-live="polite">
+      <div class="seal"><svg viewBox="0 0 24 24" fill="none" stroke-width="3"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></div>
+      <h2>Request received</h2>
+      <p id="reqDoneText"></p>
+      <p style="font-size:13.5px;margin-top:14px">Didn't receive it within a few minutes? Check your spam folder, or contact the Kamba Caucus IT Department.</p>
+    </div>
+
+    <form id="reg" novalidate autocomplete="on">
+      <input type="text" name="website" id="website" class="hp" tabindex="-1" autocomplete="off" aria-hidden="true">
+
+      <section class="step" data-step="1">
+        <div class="step-head">
+          <div class="kicker">Part 1 of 7</div>
+          <h2>Principal Member</h2>
+          <p class="lead">Your details as the registering member. Your ID number links your whole family.</p>
+        </div>
+        <div id="slot-principal"></div>
+      </section>
+
+      <section class="step" data-step="2">
+        <div class="step-head">
+          <div class="kicker">Part 2 of 7</div>
+          <h2>Marital Status</h2>
+          <p class="lead">Your marital status and, if applicable, your spouse.</p>
+        </div>
+        <div class="q" data-q="marital">
+          <p class="q-title" id="q-ms">Are you married?</p>
+          <div class="seg" role="radiogroup" aria-labelledby="q-ms">
+            <input type="radio" name="marital" id="ms-m" value="married"><label for="ms-m">Married</label>
+            <input type="radio" name="marital" id="ms-s" value="single"><label for="ms-s">Not married</label>
+          </div>
+          <div class="err">Please choose Married or Not married.</div>
+        </div>
+        <div class="q" data-q="spouseAlive" hidden>
+          <p class="q-title" id="q-sa">Is your spouse alive?</p>
+          <div class="seg" role="radiogroup" aria-labelledby="q-sa">
+            <input type="radio" name="spouseAlive" id="sa-y" value="yes"><label for="sa-y">Yes, alive</label>
+            <input type="radio" name="spouseAlive" id="sa-n" value="no"><label for="sa-n">No, deceased</label>
+          </div>
+          <div class="err">Please tell us whether your spouse is alive.</div>
+        </div>
+        <div id="widowBox" hidden>
+          <div class="notice info" style="margin:0 0 20px"><svg viewBox="0 0 24 24" fill="none" stroke-width="2"><circle cx="12" cy="12" r="9"/><path d="M12 8h.01M11 12h1v5h1"/></svg>
+            <div>We are sorry for your loss. Your late spouse&#39;s details are not required. You may still declare your <b>late spouse&#39;s parents</b> (your parents-in-law).</div></div>
+          <div class="q" data-q="declareIl">
+            <p class="q-title" id="q-di">Would you like to declare your late spouse&#39;s parents (parents-in-law)?</p>
+            <div class="seg" role="radiogroup" aria-labelledby="q-di">
+              <input type="radio" name="declareIl" id="di-y" value="yes"><label for="di-y">Yes</label>
+              <input type="radio" name="declareIl" id="di-n" value="no"><label for="di-n">No</label>
+            </div>
+            <div class="err">Please choose Yes or No.</div>
+          </div>
+        </div>
+        <div id="slot-spouse" hidden></div>
+      </section>
+
+      <section class="step" data-step="3">
+        <div class="step-head">
+          <div class="kicker">Part 3 of 7</div>
+          <h2>Children</h2>
+          <p class="lead">Choose how many children you have and a form opens for each one.</p>
+        </div>
+        <div class="q" data-q="kids">
+          <p class="q-title" id="q-k">How many children do you have?</p>
+          <div class="seg chips" role="radiogroup" aria-labelledby="q-k" id="kidChips"></div>
+          <div class="err">Please choose a number (or None).</div>
+        </div>
+        <div class="note" id="kidNote" hidden><svg viewBox="0 0 24 24" fill="none" stroke-width="2"><circle cx="12" cy="12" r="9"/><path d="M12 8h.01M11 12h1v5h1"/></svg><div>Children under 18 are registered with a <b>Birth Certificate</b> automatically, and the number is optional. If a child is <b>18 years or above</b>, a few extra questions will appear. Kamba Caucus covers up to <b>4 children</b> (under 18, or 18 and above in school).</div></div>
+        <div id="slot-children"></div>
+      </section>
+
+      <section class="step" data-step="7">
+        <div class="step-head">
+          <div class="kicker">Part 4 of 7</div>
+          <h2>Siblings</h2>
+          <p class="lead">Your brothers and sisters. This part is optional.</p>
+        </div>
+        <div class="q" data-q="hasSib">
+          <p class="q-title" id="q-sb">Do you want to include siblings?</p>
+          <div class="seg" role="radiogroup" aria-labelledby="q-sb">
+            <input type="radio" name="hasSib" id="sb-y" value="yes"><label for="sb-y">Yes</label>
+            <input type="radio" name="hasSib" id="sb-n" value="no"><label for="sb-n">No</label>
+          </div>
+          <div class="err">Please choose Yes or No.</div>
+        </div>
+        <div class="notice sub" id="sibNote" hidden style="margin:0 0 20px"><svg viewBox="0 0 24 24" fill="none" stroke-width="2"><circle cx="12" cy="12" r="9"/><path d="M12 8h.01M11 12h1v5h1"/></svg><div id="sibNoteText"></div></div>
+        <div class="q" data-q="sibs" hidden>
+          <p class="q-title" id="q-sn">How many siblings?</p>
+          <div class="seg chips" role="radiogroup" aria-labelledby="q-sn" id="sibChips"></div>
+          <div class="err">Please choose a number.</div>
+        </div>
+        <div id="slot-siblings" hidden></div>
+      </section>
+
+      <section class="step" data-step="4">
+        <div class="step-head">
+          <div class="kicker">Part 5 of 7</div>
+          <h2>Parents</h2>
+          <p class="lead">Your own parents.</p>
+        </div>
+        <div class="q" data-q="parents">
+          <p class="q-title" id="q-p">Are both of your parents alive?</p>
+          <div class="seg" role="radiogroup" aria-labelledby="q-p">
+            <input type="radio" name="parents" id="pa-b" value="both"><label for="pa-b">Yes, both</label>
+            <input type="radio" name="parents" id="pa-o" value="one"><label for="pa-o">Only one</label>
+            <input type="radio" name="parents" id="pa-n" value="none"><label for="pa-n">Neither</label>
+          </div>
+          <div class="err">Please choose an option.</div>
+        </div>
+        <div class="q" data-q="whichParent" hidden>
+          <p class="q-title" id="q-wp">Which parent is alive?</p>
+          <div class="seg" role="radiogroup" aria-labelledby="q-wp">
+            <input type="radio" name="whichParent" id="wp-a" value="a"><label for="wp-a">Father</label>
+            <input type="radio" name="whichParent" id="wp-b" value="b"><label for="wp-b">Mother</label>
+          </div>
+          <div class="err">Please choose Father or Mother.</div>
+        </div>
+        <div id="slot-father" hidden></div>
+        <div id="slot-mother" hidden></div>
+      </section>
+
+      <section class="step" data-step="5">
+        <div class="step-head">
+          <div class="kicker">Part 6 of 7</div>
+          <h2>Parents-in-Law</h2>
+          <p class="lead" id="ilLead">Your spouse's parents.</p>
+        </div>
+        <div class="q" data-q="inlaws">
+          <p class="q-title" id="q-i">Are both of your parents-in-law alive?</p>
+          <div class="seg" role="radiogroup" aria-labelledby="q-i">
+            <input type="radio" name="inlaws" id="in-b" value="both"><label for="in-b">Yes, both</label>
+            <input type="radio" name="inlaws" id="in-o" value="one"><label for="in-o">Only one</label>
+            <input type="radio" name="inlaws" id="in-n" value="none"><label for="in-n">Neither</label>
+          </div>
+          <div class="err">Please choose an option.</div>
+        </div>
+        <div class="q" data-q="whichInlaw" hidden>
+          <p class="q-title" id="q-wi">Which parent-in-law is alive?</p>
+          <div class="seg" role="radiogroup" aria-labelledby="q-wi">
+            <input type="radio" name="whichInlaw" id="wi-a" value="a"><label for="wi-a">Father-in-law</label>
+            <input type="radio" name="whichInlaw" id="wi-b" value="b"><label for="wi-b">Mother-in-law</label>
+          </div>
+          <div class="err">Please choose one.</div>
+        </div>
+        <div id="slot-fil" hidden></div>
+        <div id="slot-mil" hidden></div>
+      </section>
+
+      <section class="step" data-step="6">
+        <div class="step-head">
+          <div class="kicker">Part 7 of 7</div>
+          <h2>Review &amp; Submit</h2>
+          <p class="lead">Please check every detail carefully. Use <b>Edit</b> to make changes.</p>
+        </div>
+        <div class="alert" id="serverErr" role="alert"></div>
+        <div id="review"></div>
+        <label class="consent" data-q="consent">
+          <input type="checkbox" id="consent">
+          <span>I confirm that the information provided is true and complete, and I consent to Kamba Caucus using it to register my family under the Group Last Expense Cover.</span>
+        </label>
+        <div class="q" data-q="consentErr" style="margin-top:0"><div class="err" id="consentErr">Please tick the declaration to continue.</div></div>
+      </section>
+    </form>
+
+    <div class="actions" id="actions">
+      <button type="button" class="btn btn-ghost" id="back"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M15 18l-6-6 6-6"/></svg>Back</button>
+      <button type="button" class="btn btn-primary" id="next">Continue<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 18l6-6-6-6"/></svg></button>
+    </div>
+
+    <div class="done" id="done" aria-live="polite">
+      <div class="seal"><svg viewBox="0 0 24 24" fill="none" stroke-width="3"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></div>
+      <h2 id="doneTitle">Registration received</h2>
+      <p id="doneText">Thank you. Your family's details have been securely recorded for the Kamba Caucus Group Last Expense Cover.</p>
+      <div class="ref" id="ref"></div>
+      <p style="font-size:13.5px">Please keep this reference. If any detail changes, contact the Caucus secretariat.</p>
+    </div>
+  </div>
+</main>
+
+<footer>
+  <div class="support">
+    <div class="support-title">Need assistance?</div>
+    <p>Contact the <b>Kamba Caucus IT Department</b> for help and support.</p>
+    <div class="support-links">
+      <a href="mailto:it@kambacaucus.org" target="_top"><svg viewBox="0 0 24 24" fill="none" stroke-width="2"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></svg>it@kambacaucus.org</a>
+      <a href="tel:+254725069144" target="_top"><svg viewBox="0 0 24 24" fill="none" stroke-width="2"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2"/></svg>0725 069 144</a>
+    </div>
+  </div>
+  <div class="motto">Tukwatane Tukilye Musyi</div>
+  <div class="legal"><svg viewBox="0 0 24 24" fill="none" stroke-width="2"><rect x="4" y="10" width="16" height="10" rx="2"/><path d="M8 10V7a4 4 0 0 1 8 0v3"/></svg> Your information is confidential and used only to administer the cover. © Kamba Caucus</div>
+</footer>
+
+<div class="overlay" id="overlay" role="status" aria-live="assertive"><div class="box"><div class="spin"></div><span id="overlayMsg">Securing your registration…</span></div></div>
+
+<script>
+(function () {
+  'use strict';
+  var MAX_KIDS = 8;
+  var API_URL = 'https://script.google.com/macros/s/AKfycbyy_mp-FoSJko5PqnRRq3OSGwzq0AataXM0jLTcMBr6XkopLQGcWaXTODGjw8f4oBcmdA/exec';
+  // Internal step numbers stay fixed (7 = Siblings); ORDER is the order the member sees.
+  var ORDER = [1, 2, 3, 7, 4, 5, 6];
+  var STEP_NAMES = { 1: 'Principal', 2: 'Marital status', 3: 'Children', 7: 'Siblings', 4: 'Parents', 5: 'Parents-in-law', 6: 'Review' };
+  function pos(n) { return ORDER.indexOf(n); }
+  function stepAfter(n) { var i = pos(n) + 1; while (i < ORDER.length - 1 && !applicable(ORDER[i])) i++; return ORDER[Math.min(i, ORDER.length - 1)]; }
+  function stepBefore(n) { var i = pos(n) - 1; while (i > 0 && !applicable(ORDER[i])) i--; return ORDER[Math.max(0, i)]; }
+  function byPos(a, b) { return pos(a) - pos(b); }
+  var RX = {
+    NAME: /^[A-Za-zÀ-ÖØ-öø-ÿ][A-Za-zÀ-ÖØ-öø-ÿ .'\-]{1,79}$/,
+    DOCNO: /^[A-Z0-9][A-Z0-9\-\/]{2,24}$/,
+    EMAIL: /^[A-Za-z0-9._%+\-]+@[A-Za-z0-9.\-]+\.[A-Za-z]{2,}$/,
+    PHONE: /^\+?\d{9,15}$/,
+    TEXT: /^[A-Za-z0-9À-ÖØ-öø-ÿ][A-Za-z0-9À-ÖØ-öø-ÿ .,'&()\/\-]{1,119}$/
+  };
+  var startedAt = Date.now();
+  var sid = (window.crypto && crypto.randomUUID) ? crypto.randomUUID()
+    : 'x' + Date.now().toString(36) + Math.random().toString(36).slice(2) + Math.random().toString(36).slice(2);
+  var cur = 1, submitted = false, dirty = false, sending = false;
+  var $ = function (s, r) { return (r || document).querySelector(s); };
+  var $$ = function (s, r) { return Array.prototype.slice.call((r || document).querySelectorAll(s)); };
+  var todayISO = (function () { var d = new Date(); return d.getFullYear() + '-' + pad(d.getMonth() + 1) + '-' + pad(d.getDate()); })();
+  function pad(n) { return (n < 10 ? '0' : '') + n; }
+  function esc(s) { return String(s == null ? '' : s).replace(/[&<>"']/g, function (c) { return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]; }); }
+  function radio(name) { var r = $('input[name="' + name + '"]:checked'); return r ? r.value : null; }
+
+  // ── Person specs ──
+  var SPECS = {
+    p:   { title: 'Your details', tag: 'Principal', gender: true, docReq: true, contact: 'required', adult: true },
+    s:   { title: 'Spouse details', tag: 'Spouse', gender: true, docReq: true, contact: 'optional' },
+    fa:  { title: "Father's details", tag: 'Father', gender: false, docReq: true, contact: 'optional' },
+    mo:  { title: "Mother's details", tag: 'Mother', gender: false, docReq: true, contact: 'optional' },
+    fil: { title: "Father-in-law's details", tag: 'Father-in-law', gender: false, docReq: true, contact: 'optional' },
+    mil: { title: "Mother-in-law's details", tag: 'Mother-in-law', gender: false, docReq: true, contact: 'optional' }
+  };
+  function childSpec(i, n) { return { title: 'Child ' + i + ' of ' + n, tag: 'Child', gender: true, docReq: false, contact: 'none', child: true }; }
+  function grandSpec(i, n) { return { title: 'Child ' + i + ' of ' + n, tag: 'Grandchild', gender: true, docReq: false, contact: 'none', child: true, grand: true }; }
+  function sibSpec(i, n) { return { title: 'Sibling ' + i + ' of ' + n, tag: 'Sibling', gender: true, docReq: true, contact: 'phone' }; }
+  var SUB_SP_SPEC = { title: 'Spouse details', tag: 'Sub-Principal Spouse', gender: true, docReq: true, contact: 'optional' };
+  function subElderSpec(w) { return { title: w === 'fil' ? "Father-in-law's details" : "Mother-in-law's details", tag: w === 'fil' ? 'Father-in-law' : 'Mother-in-law', gender: false, docReq: true, contact: 'optional' }; }
+  var isChild = function (k) { return /^c\d+(g\d+)?$/.test(k); };          // c2 = child, c2g1 = that child's child
+  var isGrand = function (k) { return /^c\d+g\d+$/.test(k); };
+  var isElder = function (k) { return /^(fa|mo|fil|mil|c\d+fil|c\d+mil)$/.test(k); };
+  var isSib = function (k) { return /^b\d+$/.test(k); };
+  var subOf = function (k) { return (/^(c\d+)/.exec(k) || [])[1] || ''; };
+  var COVERED = 4;
+  var EXTRA_MSG = 'Please note: Kamba Caucus covers up to 4 children (under 18, or 18 and above in school). This is an additional child and attracts an additional premium as per the organisation&#39;s terms and conditions. Kamba Caucus will communicate further details.';
+  var SIB_MSG = 'Please note: siblings attract an additional premium as per the organisation&#39;s terms and conditions. Kamba Caucus will communicate further details.';
+  var SUBFAM_MSG = 'Please note: the Sub-Principal&#39;s spouse, children and parents-in-law are registered under the Sub-Principal and attract an additional premium as per the organisation&#39;s terms and conditions. Kamba Caucus will communicate further details.';
+  var GRAND_BLOCK_MSG = 'A child of a Sub-Principal who is <b>18 years or above</b> can only be registered if they are <b>still in school</b>. Please change the answer or remove this child.';
+  var ICON_ID = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="5" width="18" height="14" rx="2"/><circle cx="9" cy="12" r="2.2"/><path d="M14 10h4M14 14h3"/></svg>';
+  var ICON_WARN = '<svg viewBox="0 0 24 24" fill="none" stroke-width="2"><path d="M12 3l9.5 16.5h-19z"/><path d="M12 10v4M12 17h.01"/></svg>';
+  var ICON_INFO = '<svg viewBox="0 0 24 24" fill="none" stroke-width="2"><circle cx="12" cy="12" r="9"/><path d="M12 8h.01M11 12h1v5h1"/></svg>';
+  var V4 = 4, ELDER = 75;
+  // Marital answers. Principal: radios marital / spouseAlive / declareIl. Sub-Principal k: k-mar / k-alive / k-decl.
+  function mStat(pre) {
+    var m = radio(pre ? pre + '-mar' : 'marital'), a = radio(pre ? pre + '-alive' : 'spouseAlive'), d = radio(pre ? pre + '-decl' : 'declareIl');
+    return { married: m === 'married', single: m === 'single', answered: m !== null, spouse: m === 'married' && a === 'yes',
+      widowed: m === 'married' && a === 'no', inlaws: m === 'married' && (a === 'yes' || (a === 'no' && d === 'yes')),
+      undecided: m === null || (m === 'married' && (a === null || (a === 'no' && d === null))), m: m, a: a, d: d };
+  }
+  function spouseOn() { return mStat('').spouse; }
+  var ELDER_WORDS = { fa: ['father', 'He'], mo: ['mother', 'She'], fil: ['father-in-law', 'He'], mil: ['mother-in-law', 'She'] };
+  var SUB_MSG = 'Your child will be registered as a <b>Sub-Principal member</b> under you. You will be contacted for further information. An additional premium is required, part of which will be paid by Kamba Caucus as per the organisation&#39;s terms and conditions.';
+
+  function personHTML(key, spec) {
+    var k = key, h = '', child = !!spec.child;
+    h += '<div class="person" data-person="' + k + '"><div class="person-head"><span class="tag">' + esc(spec.tag) + '</span><h3>' + esc(spec.title) + '</h3></div><div class="grid">';
+    if (child) h += '<div class="field full" id="' + k + '-extra" hidden><div class="notice sub">' + ICON_INFO + '<div>' + EXTRA_MSG + '</div></div></div>';
+    var nameHint = child ? 'Enter the names exactly as they appear on the birth certificate or National ID.'
+      : k === 'p' ? 'Enter your names exactly as they appear on your National ID, e.g. Elijah Mutua Muema.'
+      : 'Enter the names exactly as they appear on the National ID.';
+    h += field(k, 'name', 'Full name <span class="opt">(as per ' + (child ? 'birth certificate / National ID' : 'National ID') + ')</span>',
+      '<input class="input" id="' + k + '-name" type="text" maxlength="80" autocomplete="' + (k === 'p' ? 'name' : 'off') + '" placeholder="e.g. Elijah Mutua Muema">', 'full', nameHint);
+    var elder = isElder(k), sib = isSib(k);
+    var dMin = elder || sib ? '1920-01-01' : '1900-01-01', dMax = elder ? shiftYears(todayISO, -30) : sib ? shiftYears(todayISO, -18) : todayISO;
+    h += field(k, 'dob', 'Date of birth', '<input class="input" id="' + k + '-dob" type="date" min="' + dMin + '" max="' + dMax + '"' + (k === 'p' ? ' autocomplete="bday"' : '') + '>', '',
+      elder ? 'Born on or after 01/01/1920 and at least 30 years old.' : sib ? 'Born on or after 01/01/1920 and at least 18 years old.' : '');
+    if (spec.gender) h += field(k, 'gender', 'Gender', seg(k + '-gender', ['Male', 'Female']), '');
+    else h += '<div class="field"></div>';
+    if (elder) {
+      h += '<div class="field full" data-f="' + k + '-agree" id="' + k + '-75" hidden><div class="notice warn">' + ICON_WARN +
+        '<div><p id="' + k + '-75msg"></p><label class="check"><input type="checkbox" id="' + k + '-agree"><span>I agree</span></label></div></div><div class="err"></div></div>';
+    }
+    if (child) {
+      h += '<div class="field full" data-f="' + k + '-doc"><div class="lab">Identification document</div>' +
+        '<div id="' + k + '-docFixed"><span class="fixed">' + ICON_ID + '<span id="' + k + '-docFixedName">Birth Certificate</span></span><div class="hint" id="' + k + '-docFixedHint">Children under 18 are registered with a Birth Certificate.</div></div>' +
+        '<div id="' + k + '-docPick" hidden>' + seg(k + '-doc', [['Birth Certificate', 'Birth Certificate'], ['ID', 'National ID']]) +
+        '<div class="hint">This child is 18 or older. Choose one document.</div></div><div class="err"></div></div>';
+    } else {
+      h += '<div class="field full"><div class="lab">Identification document</div><span class="fixed">' + ICON_ID + 'National ID</span></div>';
+    }
+    h += field(k, 'docNo', '<span id="' + k + '-docLbl">' + (child ? 'Birth certificate number' : 'National ID number') + '</span>' + (spec.docReq ? '' : ' <span class="opt" id="' + k + '-docOpt">(optional)</span>'),
+      '<input class="input" id="' + k + '-docNo" type="text" maxlength="25" autocomplete="off" autocapitalize="characters" spellcheck="false">', 'full');
+    if (child) h += adultHTML(k);
+    if (spec.contact !== 'none') {
+      var o = spec.contact === 'optional' ? ' <span class="opt">(optional)</span>' : '';
+      var oe = spec.contact === 'required' ? '' : ' <span class="opt">(optional)</span>';
+      h += field(k, 'email', 'Email address' + oe, '<input class="input" id="' + k + '-email" type="email" inputmode="email" maxlength="100" autocomplete="' + (k === 'p' ? 'email' : 'off') + '" placeholder="name@example.com">', '');
+      h += field(k, 'phone', 'Telephone number' + o, '<input class="input" id="' + k + '-phone" type="tel" inputmode="tel" maxlength="20" autocomplete="' + (k === 'p' ? 'tel' : 'off') + '" placeholder="0712 345 678">', '');
+    }
+    return h + '</div></div>';
+  }
+  // Adult-child section: confirmation, school question, school details or Sub-Principal details.
+  function adultHTML(k) {
+    var grand = isGrand(k);
+    return '<div class="full adult" id="' + k + '-adult" hidden>' +
+      '<div class="field" data-f="' + k + '-confirm18"><div class="notice warn">' + ICON_WARN +
+        '<div><p><b>This child is 18 years or above.</b></p><label class="check"><input type="checkbox" id="' + k + '-confirm18"><span>I confirm my child is 18 years or above</span></label></div></div><div class="err"></div></div>' +
+      '<div class="field" data-f="' + k + '-inSchool" id="' + k + '-schoolQ"><div class="lab">Is this child still in school?</div>' +
+        seg(k + '-inSchool', [['yes', 'Yes, in school'], ['no', 'No, not in school']]) + '<div class="err"></div></div>' +
+      '<div id="' + k + '-schoolBox" hidden>' +
+        '<div class="notice info" style="margin-bottom:16px">' + ICON_INFO + '<div>This category is required to provide proof of education. Kamba Caucus will contact you for further details.</div></div>' +
+        '</div>' +
+      '<div id="' + k + '-subBox" hidden>' +
+        (grand ? '<div class="notice warn" style="margin-bottom:16px">' + ICON_WARN + '<div>' + GRAND_BLOCK_MSG + '</div></div></div>' :
+        '<div class="notice sub" style="margin-bottom:16px">' + ICON_INFO + '<div id="' + k + '-subMsg"></div></div>' +
+        '<div class="grid">' +
+        field(k, 'email', "Child's email address", '<input class="input" id="' + k + '-email" type="email" inputmode="email" maxlength="100" autocomplete="off" placeholder="name@example.com">', '', 'Their own email, not yours.') +
+        field(k, 'phone', "Child's telephone number", '<input class="input" id="' + k + '-phone" type="tel" inputmode="tel" maxlength="20" autocomplete="off" placeholder="0712 345 678">', '', 'Their own number, not yours.') +
+        '</div>' + subFamHTML(k) + '</div>') +
+      '</div>';
+  }
+  // A Sub-Principal's own family: parents shown automatically; spouse, children (under 18 or 18+ in school) and parents-in-law.
+  function subFamHTML(k) {
+    var nm = '<span class="subName" data-sub="' + k + '">this Sub-Principal</span>';
+    var chips = '';
+    for (var n = 0; n <= MAX_KIDS; n++) chips += '<input type="radio" name="' + k + '-gk" id="' + k + '-gk' + n + '" value="' + n + '"><label for="' + k + '-gk' + n + '">' + (n === 0 ? 'None' : n) + '</label>';
+    return '<div class="subfam" id="' + k + '-fam">' +
+      '<div class="subfam-h"><span class="tag">Sub-Principal family</span><h4>' + nm + '&#39;s family</h4></div>' +
+      '<div class="notice sub" style="margin-bottom:18px">' + ICON_INFO + '<div>' + SUBFAM_MSG + '</div></div>' +
+      '<div class="ro"><div class="lab">Parents</div><div class="ro-val" id="' + k + '-ro"></div><div class="hint">Taken automatically from Parts 1 and 2.</div></div>' +
+      '<div class="q" data-q="' + k + '-mar"><p class="q-title">Is ' + nm + ' married?</p>' + seg(k + '-mar', [['married', 'Married'], ['single', 'Not married']]) + '<div class="err">Please choose Married or Not married.</div></div>' +
+      '<div class="q" data-q="' + k + '-alive" hidden><p class="q-title">Is ' + nm + '&#39;s spouse alive?</p>' + seg(k + '-alive', [['yes', 'Yes, alive'], ['no', 'No, deceased']]) + '<div class="err">Please tell us whether the spouse is alive.</div></div>' +
+      '<div id="' + k + '-widow" hidden><div class="notice info" style="margin:0 0 18px">' + ICON_INFO + '<div>We are sorry for the loss. The late spouse&#39;s details are not required. You may still declare the <b>late spouse&#39;s parents</b>.</div></div>' +
+        '<div class="q" data-q="' + k + '-decl"><p class="q-title">Would you like to declare the late spouse&#39;s parents (parents-in-law)?</p>' + seg(k + '-decl', [['yes', 'Yes'], ['no', 'No']]) + '<div class="err">Please choose Yes or No.</div></div></div>' +
+      '<div id="' + k + '-spSlot" hidden>' + personHTML(k + 's', SUB_SP_SPEC) + '</div>' +
+      '<div class="q" data-q="' + k + '-gk"><p class="q-title">How many children does ' + nm + ' have?</p><div class="seg chips" role="radiogroup">' + chips + '</div>' +
+        '<div class="hint" style="margin-top:8px">Children under 18, or 18 and above who are still in school. Up to 4 children are covered.</div><div class="err">Please choose a number (or None).</div></div>' +
+      '<div id="' + k + '-gkSlot" data-n="0"></div>' +
+      '<div id="' + k + '-ilBox" hidden>' +
+        '<div class="q" data-q="' + k + '-il"><p class="q-title">Are both of the spouse&#39;s parents alive?</p>' + seg(k + '-il', [['both', 'Yes, both'], ['one', 'Only one'], ['none', 'Neither']]) + '<div class="err">Please choose an option.</div></div>' +
+        '<div class="q" data-q="' + k + '-wil" hidden><p class="q-title">Which parent is alive?</p>' + seg(k + '-wil', [['a', 'Father-in-law'], ['b', 'Mother-in-law']]) + '<div class="err">Please choose one.</div></div>' +
+        '<div id="' + k + '-filSlot" hidden>' + personHTML(k + 'fil', subElderSpec('fil')) + '</div>' +
+        '<div id="' + k + '-milSlot" hidden>' + personHTML(k + 'mil', subElderSpec('mil')) + '</div>' +
+      '</div></div>';
+  }
+  function field(k, f, label, control, cls, hint) {
+    return '<div class="field ' + (cls || '') + '" data-f="' + k + '-' + f + '"><' + (control.indexOf('class="seg"') > -1 ? 'div class="lab"' : 'label for="' + k + '-' + f + '"') + '>' + label + '</' + (control.indexOf('class="seg"') > -1 ? 'div' : 'label') + '>' +
+      control + (hint ? '<div class="hint">' + hint + '</div>' : '') + '<div class="err"></div></div>';
+  }
+  function seg(name, opts) {
+    return '<div class="seg' + (opts.length === 2 || opts.length === 3 ? ' cols' + opts.length : '') + '" role="radiogroup">' + opts.map(function (o, i) {
+      var id = name + '-' + i, val = Array.isArray(o) ? o[0] : o, lab = Array.isArray(o) ? o[1] : o;
+      return '<input type="radio" name="' + name + '" id="' + id + '" value="' + esc(val) + '"><label for="' + id + '">' + esc(lab) + '</label>';
+    }).join('') + '</div>';
+  }
+
+  function childIsAdult(k) {
+    var el = document.getElementById(k + '-dob'), v = el ? el.value : '';
+    return /^\d{4}-\d{2}-\d{2}$/.test(v) && v <= todayISO && ageOn(v) >= 18;
+  }
+  function childAge(k) { var d = dobOf(k); return d && d <= todayISO ? ageOn(d) : -1; }
+  /** minor | school | sub | undecided */
+  function childMode(k) {
+    var a = childAge(k);
+    if (a < 18) return 'minor';
+    var s = radio(k + '-inSchool');
+    return s === 'yes' ? 'school' : s === 'no' ? 'sub' : 'undecided';
+  }
+  function docFor(k) {
+    if (!isChild(k)) return 'ID';
+    var m = childMode(k);
+    return m === 'minor' ? 'Birth Certificate' : m === 'sub' ? 'ID' : (radio(k + '-doc') || '');
+  }
+  function docName(d) { return d === 'ID' ? 'National ID' : d; }
+  function syncChild(k) {
+    if (!isChild(k)) return;
+    var el = function (s) { return document.getElementById(k + '-' + s); };
+    if (!el('docFixed')) return;
+    var m = childMode(k), adult = m !== 'minor', a = childAge(k);
+    el('adult').hidden = !adult;
+    el('schoolQ').hidden = !adult;
+    el('schoolBox').hidden = m !== 'school';
+    el('subBox').hidden = m !== 'sub';
+    if (el('subMsg')) el('subMsg').innerHTML = SUB_MSG;
+    var grand = isGrand(k);
+    // Document: minor → Birth Certificate (fixed); Sub-Principal → National ID (fixed); in school → choose one.
+    var fixed = m === 'minor' || (m === 'sub' && !grand);
+    el('docFixed').hidden = !fixed; el('docPick').hidden = fixed;
+    el('docFixedName').textContent = m === 'sub' ? 'National ID' : 'Birth Certificate';
+    el('docFixedHint').textContent = m === 'sub' ? 'Sub-Principal members are registered with their National ID.' : 'Children under 18 are registered with a Birth Certificate.';
+    if (fixed) $$('input[name="' + k + '-doc"]').forEach(function (r) { r.checked = false; });
+    if (el('docOpt')) el('docOpt').hidden = m === 'sub';
+    var tag = document.querySelector('[data-person="' + k + '"] .tag');
+    if (tag) tag.textContent = grand ? 'Grandchild' : m === 'sub' ? 'Sub-Principal' : 'Child';
+    syncDocLabel(k);
+  }
+  // 4-child rule: the first 4 counted children (under 18, or 18+ in school) in listed order are covered.
+  var EXTRA = {};
+  function groupKeys() {
+    var n = +(radio('kids') || 0), top = [], groups = [];
+    for (var i = 1; i <= n; i++) top.push('c' + i);
+    groups.push(top);
+    top.forEach(function (k) {
+      if (childMode(k) !== 'sub') return;
+      var g = +(radio(k + '-gk') || 0), arr = [];
+      for (var j = 1; j <= g; j++) arr.push(k + 'g' + j);
+      groups.push(arr);
+    });
+    return groups;
+  }
+  function syncExtras() {
+    EXTRA = {};
+    groupKeys().forEach(function (arr) {
+      var c = 0;
+      arr.forEach(function (k) {
+        if (!document.getElementById(k + '-extra')) return;
+        var m = childMode(k), counted = m === 'minor' || m === 'school';
+        if (counted) c++;
+        var extra = counted && c > COVERED;
+        EXTRA[k] = extra;
+        document.getElementById(k + '-extra').hidden = !extra;
+        var tag = document.querySelector('[data-person="' + k + '"] .tag');
+        if (tag) { tag.classList.toggle('extra', extra); if (extra) tag.textContent = 'Additional child'; }
+      });
+    });
+  }
+  function firstName(k, fallback) { var n = properName(readPerson(k).name).split(' ')[0]; return n || fallback; }
+  function syncSub(k) {
+    if (!document.getElementById(k + '-fam') || childMode(k) !== 'sub') return;
+    var who = firstName(k, 'this Sub-Principal');
+    $$('.subName[data-sub="' + k + '"]').forEach(function (s) { s.textContent = who; });
+    var pn = properName(readPerson('p').name), sn = spouseOn() ? properName(readPerson('s').name) : '';
+    document.getElementById(k + '-ro').textContent = (pn || 'Principal member') + (sn ? ' and ' + sn : '');
+    var ms = mStat(k), sp = ms.spouse, ilOn = ms.inlaws;
+    document.querySelector('[data-q="' + k + '-alive"]').hidden = !ms.married;
+    document.getElementById(k + '-widow').hidden = !ms.widowed;
+    document.getElementById(k + '-spSlot').hidden = !sp;
+    document.getElementById(k + '-ilBox').hidden = !ilOn;
+    var il = radio(k + '-il'), wi = radio(k + '-wil');
+    document.querySelector('[data-q="' + k + '-wil"]').hidden = il !== 'one';
+    document.getElementById(k + '-filSlot').hidden = !(ilOn && (il === 'both' || (il === 'one' && wi === 'a')));
+    document.getElementById(k + '-milSlot').hidden = !(ilOn && (il === 'both' || (il === 'one' && wi === 'b')));
+    var want = +(radio(k + '-gk') || 0), slot = document.getElementById(k + '-gkSlot');
+    if (+slot.getAttribute('data-n') !== want) renderGrand(k, want);
+    for (var j = 1; j <= want; j++) syncChild(k + 'g' + j);
+  }
+  var syncChildDoc = syncChild;
+  function syncElder(k) {
+    var box = document.getElementById(k + '-75');
+    if (!box) return;
+    var d = dobOf(k), a = d && d <= todayISO ? ageOn(d) : -1, w = ELDER_WORDS[k];
+    var show = a >= ELDER;
+    box.hidden = !show;
+    if (!show) { document.getElementById(k + '-agree').checked = false; return; }
+    var fil = /fil$/.test(k);
+    var who = w ? 'Your ' + w[0] : esc(firstName(subOf(k), 'The Sub-Principal')) + '&#39;s ' + (fil ? 'father-in-law' : 'mother-in-law');
+    document.getElementById(k + '-75msg').innerHTML = who + ' is <b>' + a + ' years old</b>. ' + (w ? w[1] : fil ? 'He' : 'She') +
+      ' is not covered under the normal Last Expense cover and will be covered under the <b>Kamba Caucus internal terms</b>.' +
+      (w ? '' : ' As a member of the Sub-Principal&#39;s family, an additional premium applies as per the organisation&#39;s terms and conditions.');
+  }
+
+  function readPerson(k) {
+    var g = function (f) { var el = document.getElementById(k + '-' + f); return el ? el.value.trim() : ''; };
+    var x = { name: g('name').replace(/\s+/g, ' '), dob: g('dob'), gender: radio(k + '-gender') || '', doc: docFor(k),
+      docNo: g('docNo').toUpperCase().replace(/\s+/g, ''), email: g('email').toLowerCase(), phone: g('phone').replace(/[\s\-()]/g, '') };
+    if (isChild(k)) {
+      var m = childMode(k);
+      if (m !== 'sub') { x.email = ''; x.phone = ''; }
+      if (m !== 'minor') {
+        x.confirm18 = !!(document.getElementById(k + '-confirm18') || {}).checked;
+        x.inSchool = radio(k + '-inSchool');
+      }
+    }
+    var agree = document.getElementById(k + '-agree');
+    if (agree && !document.getElementById(k + '-75').hidden) x.agree75 = agree.checked;
+    return x;
+  }
+  function setErr(key, msg) {
+    var box = document.querySelector('[data-f="' + key + '"]') || document.querySelector('[data-q="' + key + '"]');
+    if (!box) return null;
+    var e = box.querySelector('.err');
+    if (msg) { box.classList.add('invalid'); if (e && box.hasAttribute('data-f')) e.textContent = msg; }
+    else box.classList.remove('invalid');
+    var inp = box.querySelector('input');
+    if (inp) inp.setAttribute('aria-invalid', msg ? 'true' : 'false');
+    return msg ? box : null;
+  }
+  function ageOn(iso) {
+    var p = iso.split('-'), t = new Date(), a = t.getFullYear() - +p[0];
+    var md = (t.getMonth() + 1 - +p[1]) || (t.getDate() - +p[2]);
+    return md < 0 ? a - 1 : a;
+  }
+  function validPerson(k, spec) {
+    var v = readPerson(k), first = null;
+    function chk(f, msg) { var b = setErr(k + '-' + f, msg); if (b && !first) first = b; }
+    chk('name', !v.name ? 'Please enter the full name.' : (!RX.NAME.test(v.name) || v.name.split(' ').length < 2) ? 'Enter at least two names, using letters only.' : '');
+    var dobMsg = '';
+    if (!v.dob) dobMsg = 'Please enter the date of birth.';
+    else if (!/^\d{4}-\d{2}-\d{2}$/.test(v.dob) || v.dob < '1900-01-01' || v.dob > todayISO) dobMsg = 'Please enter a valid date between 1900 and today.';
+    else if (spec.adult && ageOn(v.dob) < 18) dobMsg = 'The principal member must be at least 18 years old.';
+    chk('dob', dobMsg);
+    if (spec.gender) chk('gender', v.gender ? '' : 'Please select gender.');
+    chk('doc', v.doc ? '' : 'Please choose Birth Certificate or National ID.');
+    chk('docNo', !v.docNo ? (spec.docReq ? 'Please enter the document number.' : '') : RX.DOCNO.test(v.docNo) ? '' : 'Use letters, numbers, "-" or "/" only (3–25 characters).');
+    if (spec.contact !== 'none') {
+      chk('email', !v.email ? (spec.contact === 'required' ? 'Please enter your email address.' : '') : RX.EMAIL.test(v.email) ? '' : 'Please enter a valid email address.');
+      chk('phone', !v.phone ? (spec.contact === 'required' ? 'Please enter your telephone number.' : spec.contact === 'phone' ? 'Please enter the telephone number.' : '') : RX.PHONE.test(v.phone) ? '' : 'Enter a valid number, e.g. 0712345678 or +254712345678.');
+    }
+    if (isChild(k)) {
+      var m = childMode(k), a = childAge(k);
+      if (m !== 'minor') {
+        chk('confirm18', v.confirm18 ? '' : 'Please tick to confirm this child is 18 years or above.');
+        chk('inSchool', !v.inSchool ? 'Please say whether this child is still in school.' :
+          (isGrand(k) && m === 'sub') ? 'A child of a Sub-Principal aged 18 or above must be in school to be registered.' : '');
+      }
+      if (m === 'sub' && !isGrand(k)) {
+        var pr = readPerson('p');
+        chk('docNo', !v.docNo ? 'Please enter the National ID number.' : RX.DOCNO.test(v.docNo) ? '' : 'Use letters, numbers, "-" or "/" only (3–25 characters).');
+        chk('email', !v.email ? "Please enter your child's email address." : !RX.EMAIL.test(v.email) ? 'Please enter a valid email address.' :
+          v.email === pr.email ? "Please enter your child's own email (not yours)." : '');
+        chk('phone', !v.phone ? "Please enter your child's telephone number." : !RX.PHONE.test(v.phone) ? 'Enter a valid number, e.g. 0712345678.' :
+          phoneKey(v.phone) === phoneKey(pr.phone) ? "Please enter your child's own number (not yours)." : '');
+      }
+    }
+    var ag = document.getElementById(k + '-75');
+    if (ag && !ag.hidden) chk('agree', v.agree75 ? '' : 'Please read the notice and tick "I agree" to continue.');
+    return first;
+  }
+  function phoneKey(v) {
+    var d = String(v || '').replace(/\D/g, '');
+    if (d.length === 12 && d.indexOf('254') === 0) d = '0' + d.slice(3);
+    else if (d.length === 9 && /^[17]/.test(d)) d = '0' + d;
+    return d;
+  }
+
+  // ── Mount static people ──
+  function mount(slot, key, spec) { var el = document.getElementById('slot-' + slot); el.innerHTML = personHTML(key, spec); }
+  $$('.seg:not(.chips)').forEach(function (g) { var n = g.querySelectorAll('label').length; if (n === 2 || n === 3) g.classList.add('cols' + n); });
+  mount('principal', 'p', SPECS.p);
+  $('#slot-principal').insertAdjacentHTML('beforeend',
+    '<div class="dupguard" id="dupGuard" hidden role="alert"><svg viewBox="0 0 24 24" fill="none" stroke-width="2"><circle cx="12" cy="12" r="9"/><path d="M12 7.5v5.5M12 16.5h.01"/></svg>' +
+    '<div><div class="dup-title">Already registered</div><p id="dupText"></p>' +
+    '<div class="dup-links"><a href="#" class="dup-req" id="dupReq">🔄 Request a data update</a><a href="mailto:it@kambacaucus.org" target="_top">✉ it@kambacaucus.org</a><a href="tel:+254725069144" target="_top">✆ 0725 069 144</a></div></div></div>');
+  mount('spouse', 's', SPECS.s);
+  mount('father', 'fa', SPECS.fa);
+  mount('mother', 'mo', SPECS.mo);
+  mount('fil', 'fil', SPECS.fil);
+  mount('mil', 'mil', SPECS.mil);
+
+  // ── Children ──
+  var chipHTML = '';
+  for (var n = 0; n <= MAX_KIDS; n++) chipHTML += '<input type="radio" name="kids" id="k' + n + '" value="' + n + '"><label for="k' + n + '">' + (n === 0 ? 'None' : n) + '</label>';
+  $('#kidChips').innerHTML = chipHTML;
+  var sibChipHTML = '';
+  for (var sn = 1; sn <= MAX_KIDS; sn++) sibChipHTML += '<input type="radio" name="sibs" id="sn' + sn + '" value="' + sn + '"><label for="sn' + sn + '">' + sn + '</label>';
+  $('#sibChips').innerHTML = sibChipHTML;
+  $('#sibNoteText').innerHTML = SIB_MSG;
+  var kidCache = {};
+  function renderKids(n) {
+    var slot = $('#slot-children');
+    $$('.person', slot).forEach(function (el) { var k = el.getAttribute('data-person'); kidCache[k] = snapshot(el); });
+    var h = '';
+    for (var i = 1; i <= n; i++) h += personHTML('c' + i, childSpec(i, n));
+    slot.innerHTML = h;
+    for (var j = 1; j <= n; j++) restore(document.querySelector('[data-person="c' + j + '"]'), kidCache['c' + j]);
+    $('#kidNote').hidden = n === 0;
+  }
+  function renderGrand(k, n) {
+    var slot = document.getElementById(k + '-gkSlot');
+    $$('.person', slot).forEach(function (el) { kidCache[el.getAttribute('data-person')] = snapshot(el); });
+    var h = '';
+    for (var i = 1; i <= n; i++) h += personHTML(k + 'g' + i, grandSpec(i, n));
+    slot.innerHTML = h; slot.setAttribute('data-n', n);
+    for (var j = 1; j <= n; j++) restore(document.querySelector('[data-person="' + k + 'g' + j + '"]'), kidCache[k + 'g' + j]);
+  }
+  function renderSibs(n) {
+    var slot = $('#slot-siblings');
+    $$('.person', slot).forEach(function (el) { kidCache[el.getAttribute('data-person')] = snapshot(el); });
+    var h = '';
+    for (var i = 1; i <= n; i++) h += personHTML('b' + i, sibSpec(i, n));
+    slot.innerHTML = h;
+    for (var j = 1; j <= n; j++) restore(document.querySelector('[data-person="b' + j + '"]'), kidCache['b' + j]);
+  }
+  function snapshot(el) {
+    var o = {};
+    $$('input, select', el).forEach(function (i) {
+      if (i.type === 'radio') { if (i.checked) o[i.name] = i.value; }
+      else if (i.type === 'checkbox') o[i.id] = i.checked;
+      else o[i.id] = i.value;
+    });
+    return o;
+  }
+  function restore(el, o) {
+    if (!el || !o) return;
+    var k = el.getAttribute('data-person');
+    var apply = function () {
+      $$('input, select', el).forEach(function (i) {
+        if (i.type === 'radio') i.checked = o[i.name] === i.value;
+        else if (i.type === 'checkbox') i.checked = !!o[i.id];
+        else if (o[i.id] != null) i.value = o[i.id];
+      });
+    };
+    apply();
+    syncChild(k);
+    if (isChild(k) && !isGrand(k)) { syncSub(k); apply(); syncChild(k); syncSub(k); }
+    $$('[id$="-75"]', el).forEach(function (b) { var kk = b.id.slice(0, -3); syncElder(kk); var a = document.getElementById(kk + '-agree'); if (a && !b.hidden) a.checked = !!o[kk + '-agree']; });
+    if (o[k + '-doc'] && childMode(k) !== 'minor' && childMode(k) !== 'sub') $$('input[name="' + k + '-doc"]').forEach(function (r) { r.checked = r.value === o[k + '-doc']; });
+    syncDocLabel(k);
+  }
+
+  // ── Dynamic visibility ──
+  function syncDocLabel(k) {
+    var lbl = document.getElementById(k + '-docLbl'); if (!lbl) return;
+    var d = docFor(k);
+    lbl.textContent = d === 'Birth Certificate' ? 'Birth certificate number' : d === 'ID' ? 'National ID number' : 'Document number';
+  }
+  function sync() {
+    var ms = mStat('');
+    $('[data-q="spouseAlive"]').hidden = !ms.married;
+    $('#widowBox').hidden = !ms.widowed;
+    $('#slot-spouse').hidden = !ms.spouse;
+    $('#ilLead').textContent = ms.widowed ? "Your late spouse's parents." : "Your spouse's parents.";
+    var pa = radio('parents'), wp = radio('whichParent');
+    $('[data-q="whichParent"]').hidden = pa !== 'one';
+    $('#slot-father').hidden = !(pa === 'both' || (pa === 'one' && wp === 'a'));
+    $('#slot-mother').hidden = !(pa === 'both' || (pa === 'one' && wp === 'b'));
+    var il = radio('inlaws'), wi = radio('whichInlaw');
+    $('[data-q="whichInlaw"]').hidden = il !== 'one';
+    $('#slot-fil').hidden = !(il === 'both' || (il === 'one' && wi === 'a'));
+    $('#slot-mil').hidden = !(il === 'both' || (il === 'one' && wi === 'b'));
+    var hb = radio('hasSib') === 'yes';
+    $('[data-q="sibs"]').hidden = !hb; $('#sibNote').hidden = !hb; $('#slot-siblings').hidden = !hb;
+    for (var i = 1; i <= +(radio('kids') || 0); i++) syncSub('c' + i);
+    syncExtras();
+    renderStepper();
+  }
+
+  document.addEventListener('change', function (e) {
+    var t = e.target; dirty = true;
+    if (t.name === 'kids') { renderKids(+t.value); setErr('kids', ''); }
+    if (t.name === 'sibs') { renderSibs(+t.value); setErr('sibs', ''); }
+    if (/-doc$/.test(t.name)) syncDocLabel(t.name.replace(/-doc$/, ''));
+    if (/-dob$/.test(t.id)) { var dk = t.id.slice(0, -4); if (isChild(dk)) syncChild(dk); if (isElder(dk)) syncElder(dk); }
+    if (/^c\d+(g\d+)?-inSchool$/.test(t.name)) syncChild(t.name.split('-')[0]);
+    if (t.name && document.querySelector('[data-q="' + t.name + '"]')) setErr(t.name, '');
+    var f = t.closest && t.closest('.field'); if (f) f.classList.remove('invalid');
+    if (t.id === 'consent') { $('[data-q="consentErr"]').classList.remove('invalid'); }
+    sync();
+  });
+  document.addEventListener('input', function (e) {
+    dirty = true;
+    if (/-dob$/.test(e.target.id)) { var dk = e.target.id.slice(0, -4); if (isChild(dk)) { syncChild(dk); syncExtras(); } if (isElder(dk)) syncElder(dk); }
+    var f = e.target.closest && e.target.closest('.field');
+    if (f && f.classList.contains('invalid')) f.classList.remove('invalid');
+  });
+
+  // ── Steps ──
+  function applicable(n) { if (n !== 5) return true; var ms = mStat(''); return ms.undecided || ms.inlaws; }
+  function renderStepper() {
+    var h = '';
+    ORDER.forEach(function (i) {
+      var cls = i === cur ? 'current' : !applicable(i) ? 'skipped' : pos(i) < pos(cur) ? 'past' : '';
+      h += '<li class="' + cls + '"' + (i === cur ? ' aria-current="step"' : '') + '><div class="bar"></div><span class="lbl">' + STEP_NAMES[i] + (applicable(i) ? '' : ' (n/a)') + '</span></li>';
+    });
+    $('#steps').innerHTML = h;
+    var total = ORDER.filter(applicable).length;
+    var at = ORDER.filter(function (i) { return applicable(i) && pos(i) <= pos(cur); }).length;
+    $('#stepNow').innerHTML = 'Step <b>' + at + '</b> of ' + total + ' · <b>' + STEP_NAMES[cur] + '</b>';
+  }
+  var reachedReview = false;
+  function show(n) {
+    cur = n;
+    if (n === 6 && TOKEN) reachedReview = true;
+    $$('.step').forEach(function (s) { s.classList.toggle('active', +s.getAttribute('data-step') === n); });
+    var noBack = TOKEN && (FOCUS ? !FOCUS.some(function (s) { return pos(s) < pos(n); }) : n === 1);
+    $('#back').style.visibility = noBack ? 'hidden' : 'visible';
+    queueSave();                                            // remember which part the member is on
+    var nx = $('#next');
+    if (n === 6) { buildReview(); nx.className = 'btn btn-gold'; nx.innerHTML = 'Submit registration<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>'; }
+    else { nx.className = 'btn btn-primary'; nx.innerHTML = 'Continue<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 18l6-6-6-6"/></svg>'; }
+    renderStepper();
+    var top = $('#stepper').getBoundingClientRect().top + window.pageYOffset - 12;
+    if (window.pageYOffset > top) window.scrollTo({ top: top, behavior: 'smooth' });
+  }
+  // Family logic: dates must make sense relative to the principal member / spouse.
+  function shiftYears(iso, n) { var p = iso.split('-'); return (+p[0] + n) + '-' + p[1] + '-' + p[2]; }
+  function plusDay(iso) { var p = iso.split('-'), d = new Date(+p[0], +p[1] - 1, +p[2] + 1); return d.getFullYear() + '-' + pad(d.getMonth() + 1) + '-' + pad(d.getDate()); }
+  function dobOf(k) { var el = document.getElementById(k + '-dob'); var v = el ? el.value : ''; return /^\d{4}-\d{2}-\d{2}$/.test(v) ? v : ''; }
+  function familyDobError(k) {
+    var d = dobOf(k), pd = dobOf('p'), sd = dobOf('s');
+    if (!d) return '';
+    if (k === 's' && ageOn(d) < 18) return 'Your spouse must be at least 18 years old.';
+    if (/^c\d+s$/.test(k) && ageOn(d) < 18) return 'The spouse must be at least 18 years old.';
+    if (isSib(k)) {
+      if (d < '1920-01-01') return 'Siblings must be born on or after 01/01/1920.';
+      if (ageOn(d) < 18) return 'Siblings must be at least 18 years old.';
+    }
+    if (isGrand(k)) {
+      var sb = dobOf(subOf(k));
+      if (sb && d < shiftYears(sb, 12)) return "A child must be born at least 12 years after the Sub-Principal's date of birth.";
+    }
+    if (/^c\d+(fil|mil)$/.test(k)) {
+      var ssd = dobOf(subOf(k) + 's');
+      if (d >= '1920-01-01' && ageOn(d) >= 30 && ssd && d > shiftYears(ssd, -12)) return "A parent-in-law must be born at least 12 years before the spouse's date of birth.";
+    }
+    if (isElder(k)) {
+      var a = ageOn(d), who = /(fil|mil)$/.test(k) ? 'Parents-in-law' : 'Parents';
+      if (d < '1920-01-01') return who + ' must be born on or after 01/01/1920.';
+      if (a < 30) return who + ' must be at least 30 years old (this date gives ' + a + ' years).';
+    }
+    if (isChild(k) && !isGrand(k) && pd && d < shiftYears(pd, 12)) return "A child must be born at least 12 years after the principal member's date of birth.";
+    if ((k === 'fa' || k === 'mo') && pd && d > shiftYears(pd, -12)) return "A parent must be born at least 12 years before the principal member's date of birth.";
+    if ((k === 'fil' || k === 'mil') && sd && d > shiftYears(sd, -12)) return "A parent-in-law must be born at least 12 years before your spouse's date of birth.";
+    return '';
+  }
+  function validateStep(n) {
+    var first = null, b;
+    function q(name, ok) { b = setErr(name, ok ? '' : 'x'); if (b && !first) first = b; }
+    function per(k, spec) {
+      b = validPerson(k, spec); if (b && !first) first = b;
+      var box = document.querySelector('[data-f="' + k + '-dob"]');
+      if (box && !box.classList.contains('invalid')) { b = setErr(k + '-dob', familyDobError(k)); if (b && !first) first = b; }
+    }
+    if (n === 1) per('p', SPECS.p);
+    if (n === 2) {
+      var m2 = mStat(''); q('marital', m2.answered);
+      if (m2.married) q('spouseAlive', m2.a !== null);
+      if (m2.spouse) per('s', SPECS.s);
+      if (m2.widowed) q('declareIl', m2.d !== null);
+    }
+    if (n === 3) {
+      var k = radio('kids'); q('kids', k !== null);
+      for (var i = 1; i <= +(k || 0); i++) {
+        var ck = 'c' + i;
+        per(ck, childSpec(i, +k));
+        if (childMode(ck) !== 'sub') continue;
+        var sm = mStat(ck); q(ck + '-mar', sm.answered);
+        if (sm.married) q(ck + '-alive', sm.a !== null);
+        if (sm.widowed) q(ck + '-decl', sm.d !== null);
+        if (sm.spouse) per(ck + 's', SUB_SP_SPEC);
+        var gk = radio(ck + '-gk'); q(ck + '-gk', gk !== null);
+        for (var j = 1; j <= +(gk || 0); j++) per(ck + 'g' + j, grandSpec(j, +gk));
+        if (sm.inlaws) {
+          var il = radio(ck + '-il'), wi = radio(ck + '-wil'); q(ck + '-il', il);
+          if (il === 'one') q(ck + '-wil', wi);
+          if (il === 'both' || (il === 'one' && wi === 'a')) per(ck + 'fil', subElderSpec('fil'));
+          if (il === 'both' || (il === 'one' && wi === 'b')) per(ck + 'mil', subElderSpec('mil'));
+        }
+      }
+    }
+    if (n === 7) {
+      var hb = radio('hasSib'); q('hasSib', hb);
+      if (hb === 'yes') {
+        var sn = radio('sibs'); q('sibs', sn !== null);
+        for (var si = 1; si <= +(sn || 0); si++) per('b' + si, sibSpec(si, +sn));
+      }
+    }
+    if (n === 4 || n === 5) {
+      var g = n === 4 ? 'parents' : 'inlaws', w = n === 4 ? 'whichParent' : 'whichInlaw';
+      var a = n === 4 ? 'fa' : 'fil', bb = n === 4 ? 'mo' : 'mil';
+      var v = radio(g); q(g, v);
+      if (v === 'one') q(w, radio(w));
+      if (v === 'both' || (v === 'one' && radio(w) === 'a')) per(a, SPECS[a]);
+      if (v === 'both' || (v === 'one' && radio(w) === 'b')) per(bb, SPECS[bb]);
+    }
+    if (n === 6) {
+      var dup = duplicateIds();
+      if (dup) { showServerErrors(['The identification number ' + dup + ' is entered for more than one person. Please correct it.']); first = $('#serverErr'); }
+      else if (!$('#consent').checked) { $('[data-q="consentErr"]').classList.add('invalid'); first = $('.consent'); }
+    }
+    if (first) {
+      first.scrollIntoView({ behavior: 'smooth', block: 'center' });
+      var f = first.querySelector('input:not([type=radio])'); if (f) setTimeout(function () { f.focus({ preventScroll: true }); }, 350);
+      return false;
+    }
+    return true;
+  }
+  function next() {
+    if (sending || checking) return;
+    if (!validateStep(cur)) return;
+    if (cur === 6 && TOKEN) {                               // update: re-check the parts the member skipped
+      for (var si = 0; si < ORDER.length - 1; si++) {
+        var s = ORDER[si];
+        if (!applicable(s)) continue;
+        show(s);
+        if (!validateStep(s)) return;
+      }
+      show(6); $('#consent').checked = true;               // all good — return to Review (declaration already ticked)
+    }
+    if (cur === 6) return submit();
+    var go = function () {
+      if (TOKEN && FOCUS) {
+        if (cur === 2 && mStat('').inlaws && !radio('inlaws')) { show(5); return; }   // marital status changed → ask about parents-in-law
+        if (cur === 7 && radio('hasSib') === 'yes' && radio('sibs') === null) { show(7); return; }
+        if (reachedReview) { show(6); return; }                 // after Review: Continue always returns to Review
+        var nx = FOCUS.filter(function (s) { return pos(s) > pos(cur); })[0]; show(nx || 6); return;
+      }   // update: only the parts that need attention
+      show(stepAfter(cur));
+    };
+    if (cur === 1) return guardThen(go);
+    go();
+  }
+
+  // ── Duplicate guard: principal National ID / phone / email already registered ──
+  var checking = false, dupCache = { sig: '', used: null };
+  function dupSig() { var p = readPerson('p'); return [TOKEN ? '' : p.docNo, phoneKey(p.phone), p.email].join('|'); }
+  function checkDup(cb) {
+    var p = readPerson('p'), sig = dupSig();
+    if (dupCache.sig === sig && dupCache.used) return cb(dupCache.used);
+    api({ action: 'check', token: TOKEN || undefined, docNo: TOKEN ? '' : p.docNo, phone: p.phone, email: p.email })
+      .then(function (res) { var u = res && res.ok ? res.used : null; if (u) dupCache = { sig: sig, used: u }; cb(u); })
+      .catch(function () { cb(null); });            // unreachable → never block; the server re-checks at submission
+  }
+  function showDupGuard(u) {
+    var g = $('#dupGuard'), list = [];
+    var any = !!(u && (u.docNo || u.phone || u.email));
+    if (u) {
+      if (u.docNo) list.push('National ID number'); if (u.phone) list.push('phone number'); if (u.email) list.push('email address');
+      var m = 'Already registered. Please see the message below.';
+      setErr('p-docNo', u.docNo ? m : ''); setErr('p-phone', u.phone ? m : ''); setErr('p-email', u.email ? m : '');
+    }
+    g.hidden = !any;
+    if (!any) return false;
+    var what = list.length > 1 ? list.slice(0, -1).join(', ') + ' and ' + list[list.length - 1] : list[0];
+    $('#dupText').innerHTML = 'The <b>' + esc(what) + '</b> you entered ' + (list.length > 1 ? 'have' : 'has') +
+      ' already been used to register a principal member. Each principal member can register only once. ' +
+      'To update your family&#39;s details, please contact the <b>Kamba Caucus IT Department</b> to receive a secure update link.';
+    return true;
+  }
+  function guardThen(go) {
+    if (window.__kcNoGuard) return go();               // automated UI tests only; the server still enforces at submission
+    var btn = $('#next'), html = btn.innerHTML;
+    checking = true; btn.disabled = true; btn.innerHTML = '<span class="spin" style="width:18px;height:18px;border-width:2px"></span>Checking…';
+    checkDup(function (u) {
+      checking = false; btn.disabled = false; btn.innerHTML = html;
+      if (showDupGuard(u)) { $('#dupGuard').scrollIntoView({ behavior: 'smooth', block: 'center' }); return; }
+      go();
+    });
+  }
+  var dupTimer = null;
+  document.addEventListener('change', function (e) {
+    if (!/^p-(docNo|phone|email)$/.test(e.target.id)) return;
+    clearTimeout(dupTimer);
+    dupTimer = setTimeout(function () {
+      var p = readPerson('p');
+      var ready = (TOKEN || RX.DOCNO.test(p.docNo)) || RX.PHONE.test(p.phone) || RX.EMAIL.test(p.email);
+      if (!ready) return;
+      checkDup(function (u) { if (u) showDupGuard(u); });
+    }, 250);
+  });
+  function back() {
+    if (TOKEN && FOCUS) { var pv = FOCUS.filter(function (s) { return pos(s) < pos(cur); }); if (pv.length) show(pv[pv.length - 1]); return; }
+    if (cur === 1) { if (!TOKEN) exitToStart(); return; }      // Back on Part 1 → start page (progress is saved)
+    show(stepBefore(cur));
+  }
+  $('#next').addEventListener('click', next);
+  $('#back').addEventListener('click', back);
+  $('#reg').addEventListener('submit', function (e) { e.preventDefault(); });
+  $('#reg').addEventListener('keydown', function (e) {
+    if (e.key === 'Enter' && e.target.tagName === 'INPUT' && e.target.type !== 'checkbox') { e.preventDefault(); next(); }
+  });
+
+  // ── Payload + review ──
+  function payload() {
+    var pms = mStat(''), hasSpouse = pms.spouse, kids = +(radio('kids') || 0), out = {
+      v: V4, sid: sid, startedAt: startedAt, website: $('#website').value,
+      principal: readPerson('p'), marital: pms.m, spouseAlive: pms.married ? pms.a : null, declareInlaws: pms.widowed ? pms.d : null,
+      hasSpouse: hasSpouse, spouse: hasSpouse ? readPerson('s') : null, children: [],
+      parents: radio('parents'), whichParent: radio('whichParent'),
+      father: null, mother: null, inlaws: null, whichInlaw: null, fil: null, mil: null,
+      consent: $('#consent').checked
+    };
+    for (var i = 1; i <= kids; i++) {
+      var k = 'c' + i, c = readPerson(k);
+      if (childMode(k) === 'sub') {
+        var cms = mStat(k), gk = radio(k + '-gk');
+        c.marital = cms.m; c.spouseAlive = cms.married ? cms.a : null; c.declareInlaws = cms.widowed ? cms.d : null;
+        c.hasSpouse = cms.spouse ? true : cms.answered ? false : null;
+        c.spouse = c.hasSpouse ? readPerson(k + 's') : null;
+        c.kids = gk === null ? null : [];
+        for (var j = 1; j <= +(gk || 0); j++) c.kids.push(readPerson(k + 'g' + j));
+        c.inlaws = cms.inlaws ? radio(k + '-il') : null; c.whichInlaw = cms.inlaws ? radio(k + '-wil') : null;
+        c.fil = cms.inlaws && !document.getElementById(k + '-filSlot').hidden ? readPerson(k + 'fil') : null;
+        c.mil = cms.inlaws && !document.getElementById(k + '-milSlot').hidden ? readPerson(k + 'mil') : null;
+      }
+      out.children.push(c);
+    }
+    var hb = radio('hasSib');
+    out.hasSiblings = hb === 'yes' ? true : hb === 'no' ? false : null;
+    out.siblings = [];
+    if (hb === 'yes') for (var b = 1; b <= +(radio('sibs') || 0); b++) out.siblings.push(readPerson('b' + b));
+    if (!$('#slot-father').hidden) out.father = readPerson('fa');
+    if (!$('#slot-mother').hidden) out.mother = readPerson('mo');
+    if (pms.inlaws) {
+      out.inlaws = radio('inlaws'); out.whichInlaw = radio('whichInlaw');
+      if (!$('#slot-fil').hidden) out.fil = readPerson('fil');
+      if (!$('#slot-mil').hidden) out.mil = readPerson('mil');
+    }
+    return out;
+  }
+  function people() {
+    var p = payload(), list = [];
+    function add(x, rel, step, gender) { list.push({ x: x, rel: rel, step: step, gender: gender || x.gender }); }
+    add(p.principal, 'Principal', 1);
+    if (p.spouse) add(p.spouse, p.spouse.gender === 'Female' ? 'Wife' : 'Husband', 2);
+    var last = function (o) { var x = list[list.length - 1]; for (var q in o) x[q] = o[q]; };
+    p.children.forEach(function (c, i) {
+      var k = 'c' + (i + 1), m = childMode(k);
+      add(c, (c.gender === 'Female' ? 'Daughter' : 'Son') + (m === 'sub' ? ' · Sub-Principal' : EXTRA[k] ? ' · Additional child' : ''), 3);
+      last({ mode: m, extra: !!EXTRA[k] });
+      if (m !== 'sub') return;
+      var who = properName(c.name).split(' ')[0] || 'Sub-Principal';
+      if (c.spouse) { add(c.spouse, who + "'s spouse · " + (c.spouse.gender === 'Female' ? 'Daughter-in-law' : 'Son-in-law'), 3); last({ subfam: true }); }
+      (c.kids || []).forEach(function (g, j) {
+        var gk = k + 'g' + (j + 1);
+        add(g, who + "'s child · " + (g.gender === 'Female' ? 'Granddaughter' : 'Grandson') + (EXTRA[gk] ? ' · Additional child' : ''), 3);
+        last({ mode: childMode(gk) === 'school' ? 'school' : 'minor', extra: !!EXTRA[gk], subfam: true });
+      });
+      if (c.fil) { add(c.fil, who + "'s father-in-law", 3, 'Male'); last({ subfam: true }); }
+      if (c.mil) { add(c.mil, who + "'s mother-in-law", 3, 'Female'); last({ subfam: true }); }
+    });
+    p.siblings.forEach(function (s) { add(s, 'Sibling', 7); last({ sib: true }); });
+    if (p.father) add(p.father, 'Father', 4, 'Male');
+    if (p.mother) add(p.mother, 'Mother', 4, 'Female');
+    if (p.fil) add(p.fil, 'Father-in-law', 5, 'Male');
+    if (p.mil) add(p.mil, 'Mother-in-law', 5, 'Female');
+    return list;
+  }
+  function duplicateIds() {
+    var seen = {}, dup = null;
+    people().forEach(function (o) { var d = o.x.docNo; if (!d) return; if (seen[d]) dup = d; seen[d] = 1; });
+    return dup;
+  }
+  function fmtDate(iso) { var p = (iso || '').split('-'); return p.length === 3 ? p[2] + '/' + p[1] + '/' + p[0] : ''; }
+  function properName(s) { return (s === s.toLowerCase() || s === s.toUpperCase()) ? s.toLowerCase().replace(/(^|[\s'\-])(\S)/g, function (m, a, b) { return a + b.toUpperCase(); }) : s; }
+  // Update links: after the highlighted items, members can also add or change anyone (same rules and notices).
+  function addMoreHTML() {
+    var n = function (c, one, many) { return c === 0 ? 'None recorded' : c + ' ' + (c === 1 ? one : many) + ' recorded'; };
+    var kids = +(radio('kids') || 0), sibs = radio('hasSib') === 'yes' ? +(radio('sibs') || 0) : 0, ams = mStat(''), sp = ams.spouse;
+    var par = radio('parents'), il = radio('inlaws');
+    var b = [['7', '+ Add siblings', n(sibs, 'sibling', 'siblings')],
+      ['3', '+ Add or change children', n(kids, 'child', 'children')]];
+    if (!sp) b.push(['2', '+ Marital status / spouse', ams.widowed ? 'Married · spouse deceased' : ams.single ? 'Not married' : 'Not recorded']);
+    b.push(['4', '+ Add parents', par === 'both' ? '2 parents recorded' : par === 'one' ? '1 parent recorded' : 'None recorded']);
+    if (ams.inlaws) b.push(['5', '+ Add parents-in-law', il === 'both' ? '2 parents-in-law recorded' : il === 'one' ? '1 parent-in-law recorded' : 'None recorded']);
+    return '<div class="addmore" id="addMore"><h4>Would you like to add anyone else?</h4>' +
+      '<p>You can also add or change family members, for example siblings or a Sub-Principal&#39;s family. The same rules and notices apply. If nothing else is needed, simply submit below.</p>' +
+      '<div class="addgrid">' + b.map(function (x) { return '<button type="button" class="addbtn" data-edit="' + x[0] + '"><b>' + x[1] + '</b><span>' + x[2] + '</span></button>'; }).join('') + '</div></div>';
+  }
+  function buildReview() {
+    var h = TOKEN ? addMoreHTML() : '', rms = mStat('');
+    var mline = rms.spouse ? '' : rms.widowed ? 'Married · spouse deceased' + (rms.d === 'yes' ? " · late spouse's parents declared" : '') : rms.single ? 'Not married' : '';
+    if (mline) h += '<div class="rv"><div class="rv-h"><div><span class="rel">Marital status</span><br><b>' + esc(mline) + '</b></div><button type="button" class="link" data-edit="2">Edit</button></div></div>';
+    people().forEach(function (o) {
+      var x = o.x;
+      h += '<div class="rv"><div class="rv-h"><div><span class="rel">' + esc(o.rel) + '</span><br><b>' + esc(properName(x.name)) + '</b></div><button type="button" class="link" data-edit="' + o.step + '">Edit</button></div><dl>' +
+        '<dt>Date of birth</dt><dd>' + esc(fmtDate(x.dob)) + '</dd>' +
+        '<dt>Gender</dt><dd>' + esc(o.gender) + '</dd>' +
+        '<dt>Document</dt><dd>' + esc(docName(x.doc)) + '</dd>' +
+        '<dt>' + esc(docName(x.doc) || 'Document') + ' number</dt><dd>' + (x.docNo ? esc(x.docNo) : '<span class="opt">Not provided</span>') + '</dd>' +
+        (x.email ? '<dt>Email</dt><dd>' + esc(x.email) + '</dd>' : '') +
+        (x.phone ? '<dt>Telephone</dt><dd>' + esc(x.phone) + '</dd>' : '') +
+        (o.mode === 'school' ? '<div class="flag">In school: This category is required to provide proof of education. Kamba Caucus will contact you for further details.</div>' : '') +
+        (o.mode === 'sub' ? '<div class="flag">Sub-Principal member: an additional premium is required, part of which will be paid by Kamba Caucus as per the organisation&#39;s terms and conditions. You will be contacted for further information.</div>' : '') +
+        (o.extra ? '<div class="flag">Additional child: Kamba Caucus covers up to 4 children (under 18, or 18 and above in school). This child attracts an additional premium as per the organisation&#39;s terms and conditions. Kamba Caucus will communicate further details.</div>' : '') +
+        (o.subfam && !o.extra ? '<div class="flag">Sub-Principal family: an additional premium applies as per the organisation&#39;s terms and conditions. Kamba Caucus will communicate further details.</div>' : '') +
+        (o.sib ? '<div class="flag">Sibling: an additional premium applies as per the organisation&#39;s terms and conditions. Kamba Caucus will communicate further details.</div>' : '') +
+        (x.agree75 ? '<div class="flag">Aged 75+: covered under the Kamba Caucus internal terms. ✓ Agreed</div>' : '') +
+        '</dl></div>';
+    });
+    $('#review').innerHTML = h;
+    $('#serverErr').classList.remove('show');
+  }
+  $('#review').addEventListener('click', function (e) { var b = e.target.closest('[data-edit]'); if (b) show(+b.getAttribute('data-edit')); });
+  function showServerErrors(errs) {
+    var box = $('#serverErr');
+    box.innerHTML = '<b>Please correct the following:</b><ul>' + errs.map(function (m) { return '<li>' + esc(m) + '</li>'; }).join('') + '</ul>';
+    box.classList.add('show');
+    box.scrollIntoView({ behavior: 'smooth', block: 'center' });
+  }
+
+  // ── Submit ──
+  function submit() {
+    if (sending) return;
+    sending = true;
+    var btn = $('#next'); btn.disabled = true; $('#back').disabled = true;
+    $('#overlay').classList.add('show');
+    var done = function () { sending = false; btn.disabled = false; $('#back').disabled = false; $('#overlay').classList.remove('show'); };
+    var onOk = function (res) {
+      done();
+      if (res && res.ok) {
+        submitted = true;
+        clearDraft();                                       // saved progress removed once safely submitted
+        $('#reg').hidden = true; $('#actions').hidden = true; $('#stepper').hidden = true; $('#ubanner').hidden = true;
+        if (res.updated) {
+          $('#doneTitle').textContent = 'Registration updated';
+          $('#doneText').textContent = "Thank you. Your family's details have been securely updated for the Kamba Caucus Group Last Expense Cover.";
+        }
+        $('#ref').textContent = 'Submission Reference No. ' + res.ref;
+        $('#done').classList.add('show');
+        window.scrollTo({ top: 0, behavior: 'smooth' });
+      } else {
+        showServerErrors((res && res.errors) || ['Something went wrong. Please try again.']);
+      }
+    };
+    var onFail = function () { done(); showServerErrors(['We could not reach the registration service. Please check your connection and press Submit again. Your details are still here.']); };
+
+    // The same payload (same submission ID) is resent on temporary failures.
+    // The server records each submission ID once, so retries can never duplicate a family.
+    var body = payload(), WAITS = [3000, 7000, 15000], attempt = 0;
+    if (TOKEN) { body.action = 'update'; body.token = TOKEN; }
+    var msg = $('#overlayMsg');
+    function retryOr(giveUp) {
+      if (attempt < WAITS.length) {
+        if (msg) msg.textContent = 'Connection is slow. Still securing your registration…';
+        setTimeout(send, WAITS[attempt++]);
+      } else giveUp();
+    }
+    function handle(res) {
+      if (res && !res.ok && res.retry) return retryOr(function () { onOk(res); });
+      onOk(res);
+    }
+    function send() {
+      if (!TOKEN && window.google && google.script && google.script.run) {
+        google.script.run.withSuccessHandler(handle).withFailureHandler(function () { retryOr(onFail); }).submitRegistration(body);
+        return;
+      }
+      api(body).then(handle).catch(function () { retryOr(onFail); });
+    }
+    if (msg) msg.textContent = TOKEN ? 'Securing your update…' : 'Securing your registration…';
+    send();
+  }
+
+  // Public page: post without cookies so multiple Google sign-ins on the phone cannot interfere.
+  function api(body) {
+    var ctl = window.AbortController ? new AbortController() : null;
+    var timer = setTimeout(function () { if (ctl) ctl.abort(); }, 60000);
+    return fetch(API_URL, { method: 'POST', body: JSON.stringify(body), credentials: 'omit', redirect: 'follow',
+      headers: { 'Content-Type': 'text/plain;charset=utf-8' }, signal: ctl ? ctl.signal : undefined })
+      .then(function (r) { clearTimeout(timer); if (!r.ok) throw new Error('HTTP ' + r.status); return r.json(); },
+            function (e) { clearTimeout(timer); throw e; });
+  }
+
+  // ── Update link mode ──
+  var TOKEN = (function () { var m = /[?&]u=([A-Za-z0-9]{40,80})(?:&|$)/.exec(window.location.search); return m ? m[1] : ''; })();
+  // Focused update: open straight at the part(s) that need attention and highlight the exact person.
+  var FOCUS = null;
+  function updateFocus(f) {
+    var parts = {}, marks = 0;
+    var mark = function (k, part) {
+      var card = document.querySelector('[data-person="' + k + '"]');
+      if (!card) return;
+      card.classList.add('focus');
+      var head = card.querySelector('.person-head');
+      if (head && !head.querySelector('.need')) head.insertAdjacentHTML('beforeend', '<span class="need">Needs your attention</span>');
+      parts[part] = 1; marks++;
+    };
+    (f.children || []).forEach(function (c, i) {
+      var k = 'c' + (i + 1);
+      if (childAge(k) >= 18 && !c.inSchool) mark(k, 3);
+      else if (c.inSchool === 'no' && (c.hasSpouse == null || c.kids == null)) mark(k, 3);     // Sub-Principal's own family not yet captured
+      ['fil', 'mil'].forEach(function (w) {
+        var box = document.getElementById(k + w + '-75'), slot = document.getElementById(k + '-' + w + 'Slot');
+        if (box && !box.hidden && slot && !slot.hidden) mark(k + w, 3);
+      });
+    });
+    [['fa', 4, '#slot-father'], ['mo', 4, '#slot-mother'], ['fil', 5, '#slot-fil'], ['mil', 5, '#slot-mil']].forEach(function (x) {
+      var box = document.getElementById(x[0] + '-75');
+      if (!$(x[2]).hidden && box && !box.hidden) mark(x[0], x[1]);
+    });
+    var list = Object.keys(parts).map(Number).sort(byPos);
+    list.marks = marks;
+    return list;
+  }
+  function setVal(id, v) { var el = document.getElementById(id); if (el && v != null) el.value = v; }
+  function setRadio(name, v) { $$('input[name="' + name + '"]').forEach(function (r) { r.checked = v != null && r.value === String(v); }); }
+  function setCheck(id, v) { var el = document.getElementById(id); if (el) el.checked = !!v; }
+  function fillPerson(k, x) {
+    if (!x) return;
+    setVal(k + '-name', x.name); setVal(k + '-dob', x.dob); setRadio(k + '-gender', x.gender);
+    setVal(k + '-docNo', x.docNo); setVal(k + '-email', x.email); setVal(k + '-phone', x.phone);
+    if (isChild(k)) {
+      setCheck(k + '-confirm18', x.confirm18); setRadio(k + '-inSchool', x.inSchool);
+      syncChild(k);
+      if (childMode(k) === 'school' || childMode(k) === 'undecided') setRadio(k + '-doc', x.doc);
+      syncChild(k);
+    }
+    if (isElder(k)) syncElder(k);
+  }
+  function fillSub(k, c) {
+    var cm = c.marital || (c.hasSpouse === true ? 'married' : c.hasSpouse === false ? 'single' : null);
+    setRadio(k + '-mar', cm); setRadio(k + '-alive', c.spouseAlive || (c.hasSpouse === true ? 'yes' : null)); setRadio(k + '-decl', c.declareInlaws);
+    syncSub(k);
+    if (c.hasSpouse) fillPerson(k + 's', c.spouse);
+    if (Array.isArray(c.kids)) setRadio(k + '-gk', c.kids.length);
+    syncSub(k);
+    (c.kids || []).forEach(function (g, j) { fillPerson(k + 'g' + (j + 1), g); });
+    if (c.hasSpouse || c.spouseAlive === 'no') { setRadio(k + '-il', c.inlaws); setRadio(k + '-wil', c.whichInlaw); syncSub(k); fillPerson(k + 'fil', c.fil); fillPerson(k + 'mil', c.mil); }
+    syncSub(k);
+  }
+  function fill(f) {
+    fillPerson('p', f.principal);
+    var id = document.getElementById('p-docNo');
+    id.readOnly = true;
+    var hint = id.parentNode.querySelector('.hint') || document.createElement('div');
+    hint.className = 'hint'; hint.textContent = 'Linked to your registration. To change it, contact the IT Department.';
+    id.parentNode.insertBefore(hint, id.nextSibling);
+    setRadio('marital', f.marital || (f.hasSpouse ? 'married' : 'single'));
+    setRadio('spouseAlive', f.spouseAlive || (f.hasSpouse ? 'yes' : null)); setRadio('declareIl', f.declareInlaws);
+    if (f.hasSpouse) fillPerson('s', f.spouse);
+    setRadio('kids', f.children.length); renderKids(f.children.length);
+    f.children.forEach(function (c, i) { fillPerson('c' + (i + 1), c); if (c.inSchool === 'no') fillSub('c' + (i + 1), c); });
+    var sibs = Array.isArray(f.siblings) ? f.siblings : [];
+    setRadio('hasSib', f.hasSiblings && sibs.length ? 'yes' : 'no');
+    if (f.hasSiblings && sibs.length) { setRadio('sibs', sibs.length); renderSibs(sibs.length); sibs.forEach(function (s, i) { fillPerson('b' + (i + 1), s); }); }
+    setRadio('parents', f.parents); setRadio('whichParent', f.whichParent);
+    fillPerson('fa', f.father); fillPerson('mo', f.mother);
+    if (f.hasSpouse || f.spouseAlive === 'no') { setRadio('inlaws', f.inlaws); setRadio('whichInlaw', f.whichInlaw); fillPerson('fil', f.fil); fillPerson('mil', f.mil); }
+    sync();
+  }
+  function startUpdateMode() {
+    $('#overlayMsg').textContent = 'Loading your registration…';
+    $('#overlay').classList.add('show');
+    var fail = function (msg) {
+      $('#overlay').classList.remove('show');
+      $('#reg').hidden = true; $('#actions').hidden = true; $('#stepper').hidden = true;
+      $('#linkErrText').textContent = msg;
+      $('#linkErr').hidden = false;
+    };
+    var tries = 0;
+    (function go() {
+      api({ action: 'load', token: TOKEN }).then(function (res) {
+        if (!res || !res.ok) {
+          if (res && res.retry && tries++ < 2) return setTimeout(go, 3000);
+          return fail((res && res.errors && res.errors[0]) || 'This update link could not be opened.');
+        }
+        fill(res.family);
+        FOCUS = updateFocus(res.family);
+        $('#ubannerText').innerHTML = 'You are <b>updating</b> your registration <b>(Submission Reference No. ' + esc(res.ref) + ')</b>. ' +
+          (FOCUS.length
+            ? '<b>Only the highlighted item' + (FOCUS.marks > 1 ? 's need' : ' needs') + ' your attention</b>. Everything else is already recorded. '
+            : 'Please review your family&#39;s details below. Use <b>Edit</b> on any section you want to change, then submit. ') +
+          'This secure link expires on <b>' + esc(res.expires) + '</b>.';
+        $('#ubanner').hidden = false;
+        $('#next').dataset.update = '1';
+        $('#overlay').classList.remove('show');
+        dirty = false; show(FOCUS.length ? FOCUS[0] : 6);
+      }).catch(function () {
+        if (tries++ < 2) return setTimeout(go, 3000);
+        fail('We could not reach the registration service. Please check your connection and reload this page.');
+      });
+    })();
+  }
+
+  // Progress is saved automatically, so no "leave page?" warning is needed for registrations.
+  window.addEventListener('beforeunload', function (e) { if (TOKEN && dirty && !submitted) { e.preventDefault(); e.returnValue = ''; } });
+
+  // ── Draft: progress saved on THIS device only (never sent anywhere); cleared on submit, "Start again", or after 7 days ──
+  var DRAFT_KEY = 'kc_registration_draft_v1', DRAFT_DAYS = 7, draftTimer = null;
+  function store() { try { return window.localStorage; } catch (e) { return null; } }
+  function readDraft() {
+    var s = store(); if (!s) return null;
+    try {
+      var d = JSON.parse(s.getItem(DRAFT_KEY) || 'null');
+      if (!d || !d.t || Date.now() - d.t > DRAFT_DAYS * 864e5) { s.removeItem(DRAFT_KEY); return null; }
+      return d;
+    } catch (e) { s.removeItem(DRAFT_KEY); return null; }
+  }
+  function clearDraft() { var s = store(); if (s) try { s.removeItem(DRAFT_KEY); } catch (e) {} }
+  function saveDraft() {
+    if (TOKEN || submitted || $('#reg').hidden) return;
+    var s = store(); if (!s) return;
+    var f = {};
+    $$('#reg input, #reg select').forEach(function (i) {
+      if (!i.id && !i.name) return;
+      if (i.id === 'website' || i.id === 'consent') return;
+      if (i.type === 'radio') { if (i.checked) f['r:' + i.name] = i.value; }
+      else if (i.type === 'checkbox') { if (i.checked) f['c:' + i.id] = true; }
+      else if (i.value) f['v:' + i.id] = i.value;
+    });
+    if (Object.keys(f).length < 2) return;                 // nothing meaningful typed yet
+    try {
+      var old = readDraft();
+      s.setItem(DRAFT_KEY, JSON.stringify({ t: Date.now(), started: (old && old.started) || Date.now(), step: cur, f: f }));
+      $('#savedNote').hidden = false;
+    } catch (e) { /* storage full or blocked: carry on without drafts */ }
+  }
+  function queueSave() { clearTimeout(draftTimer); draftTimer = setTimeout(saveDraft, 400); }
+  document.addEventListener('input', queueSave);
+  document.addEventListener('change', queueSave);
+  function applyDraft(d) {
+    var f = d.f || {};
+    if (f['r:hasSpouse'] === 'yes' && !f['r:marital']) { f['r:marital'] = 'married'; f['r:spouseAlive'] = 'yes'; }   // progress saved by the previous form version
+    ['marital', 'spouseAlive', 'declareIl', 'parents', 'whichParent', 'inlaws', 'whichInlaw', 'hasSib'].forEach(function (n) { if (f['r:' + n]) setRadio(n, f['r:' + n]); });
+    if (f['r:kids'] != null) { setRadio('kids', f['r:kids']); renderKids(+f['r:kids']); }
+    if (f['r:sibs'] != null) { setRadio('sibs', f['r:sibs']); renderSibs(+f['r:sibs']); }
+    var setAll = function () {
+      Object.keys(f).forEach(function (k) {
+        var v = f[k], key = k.slice(2);
+        if (k.indexOf('v:') === 0) { var el = document.getElementById(key); if (el) el.value = v; }
+        else if (k.indexOf('c:') === 0) { var c = document.getElementById(key); if (c) c.checked = true; }
+        else if (k.indexOf('r:') === 0) setRadio(key, v);
+      });
+    };
+    setAll();
+    for (var i = 1; i <= +(f['r:kids'] || 0); i++) syncChild('c' + i);
+    setAll();                                               // re-apply choices that depend on a child's age
+    for (var j = 1; j <= +(f['r:kids'] || 0); j++) syncChild('c' + j);
+    for (var pass = 0; pass < 2; pass++) { sync(); setAll(); $$('.person').forEach(function (el) { syncChild(el.getAttribute('data-person')); }); }   // Sub-Principal families
+    $$('[id$="-75"]').forEach(function (b) { var k = b.id.slice(0, -3); syncElder(k); var a = document.getElementById(k + '-agree'); if (a && f['c:' + k + '-agree']) a.checked = true; });
+    $$('.person').forEach(function (el) { syncDocLabel(el.getAttribute('data-person')); });
+    sync();
+    var step = +d.step || 1;
+    if (pos(step) < 0) step = 1;
+    while (step !== 1 && !applicable(step)) step = stepBefore(step);
+    show(step);
+    $('#savedNote').hidden = false;
+  }
+  function fmtStamp(t) { var d = new Date(t); return pad(d.getDate()) + '/' + pad(d.getMonth() + 1) + '/' + d.getFullYear() + ' at ' + pad(d.getHours()) + ':' + pad(d.getMinutes()); }
+  function showResume() {
+    var d = TOKEN ? null : readDraft();
+    $('#resumeCard').hidden = !d;
+    if (d) $('#resumeText').textContent = 'Started ' + fmtStamp(d.started || d.t) + ', last saved ' + fmtStamp(d.t) +
+      '. Your details are saved on this device only and are removed automatically after ' + DRAFT_DAYS + ' days.';
+    return d;
+  }
+  function exitToStart() { saveDraft(); view('landing'); showResume(); }
+  window.__kc = { payload: payload, show: show, next: next, people: people };
+  sync(); show(1);
+
+  // ── Landing & "Request a data update" ──
+  function view(v) {                                    // 'landing' | 'register' | 'request' | 'requested'
+    $('#landing').hidden = v !== 'landing';
+    $('#reqView').hidden = v !== 'request';
+    $('#reqDone').classList.toggle('show', v === 'requested');
+    var reg = v === 'register';
+    $('#reg').hidden = !reg; $('#actions').hidden = !reg; $('#stepper').hidden = !reg;
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+  }
+  $('#goRegister').addEventListener('click', function () {
+    var d = readDraft();
+    view('register');
+    if (d) applyDraft(d); else show(1);
+  });
+  $('#resumeGo').addEventListener('click', function () { var d = readDraft(); view('register'); if (d) applyDraft(d); else show(1); });
+  $('#resumeNew').addEventListener('click', function () {
+    clearDraft();
+    try { sessionStorage.setItem('kc_start_fresh', '1'); } catch (e) {}
+    window.location.reload();                              // clean, empty form
+  });
+  $('#exitBtn').addEventListener('click', exitToStart);
+  $('#goRequest').addEventListener('click', function () { view('request'); setTimeout(function () { $('#rq-id').focus(); }, 300); });
+  $('#reqBack').addEventListener('click', function () { $('#reqErr').classList.remove('show'); view('landing'); });
+  $('#dupReq').addEventListener('click', function (e) {
+    e.preventDefault();
+    var p = readPerson('p');
+    $('#rq-id').value = p.docNo; $('#rq-phone').value = p.phone;
+    view('request');
+  });
+  var reqSending = false;
+  function sendRequest() {
+    if (reqSending) return;
+    var id = $('#rq-id').value.trim().toUpperCase().replace(/\s+/g, ''), ph = $('#rq-phone').value.replace(/[\s\-()]/g, ''), bad = null;
+    bad = setErr('rq-id', RX.DOCNO.test(id) ? '' : 'Please enter your National ID number.') || bad;
+    bad = setErr('rq-phone', RX.PHONE.test(ph) ? '' : 'Enter the phone number you registered with, e.g. 0712345678.') || bad;
+    if (bad) return;
+    reqSending = true;
+    var btn = $('#reqSend'), html = btn.innerHTML;
+    btn.disabled = true; btn.innerHTML = '<span class="spin" style="width:18px;height:18px;border-width:2px"></span>Sending…';
+    $('#reqErr').classList.remove('show');
+    var done = function () { reqSending = false; btn.disabled = false; btn.innerHTML = html; };
+    var tries = 0;
+    (function go() {
+      api({ action: 'request', docNo: id, phone: ph, website: $('#website').value }).then(function (res) {
+        if (res && !res.ok && res.retry && tries++ < 2) return setTimeout(go, 3000);
+        done();
+        if (res && res.ok) {
+          $('#reqDoneText').innerHTML = 'A secure link to update your family\'s details has been sent to your registered email' +
+            (res.sentTo ? ' <b>' + esc(res.sentTo) + '</b>' : '') + '. It is valid for <b>' + esc(res.hours || 48) + ' hours</b>.';
+          view('requested');
+        } else {
+          var box = $('#reqErr');
+          box.innerHTML = '<b>' + ((res && res.notFound) ? 'Not found' : 'Request not sent') + '</b><br>' + esc(((res && res.errors) || ['Something went wrong. Please try again.'])[0]);
+          box.classList.add('show'); box.scrollIntoView({ behavior: 'smooth', block: 'center' });
+        }
+      }).catch(function () {
+        if (tries++ < 2) return setTimeout(go, 3000);
+        done();
+        var box = $('#reqErr'); box.innerHTML = '<b>Connection problem</b><br>We could not reach the service. Please check your connection and try again.'; box.classList.add('show');
+      });
+    })();
+  }
+  $('#reqSend').addEventListener('click', sendRequest);
+  $('#reqView').addEventListener('keydown', function (e) { if (e.key === 'Enter') { e.preventDefault(); sendRequest(); } });
+
+  if (TOKEN) { startUpdateMode(); $('#exitBtn').hidden = true; }
+  else {
+    var fresh = false; try { fresh = sessionStorage.getItem('kc_start_fresh') === '1'; sessionStorage.removeItem('kc_start_fresh'); } catch (e) {}
+    if (fresh) { view('register'); show(1); }
+    else { view('landing'); showResume(); }
+  }
+})();
+</script>
+</body>
+</html>
